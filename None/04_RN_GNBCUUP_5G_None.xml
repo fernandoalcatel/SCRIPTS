@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hello xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+<capabilities>
+<capability>urn:ietf:params:netconf:base:1.0</capability>
+</capabilities>
+</hello>
+]]>]]>
+<rpc message-id="1" xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+<edit-config>
+<target>
+<running />
+</target>
+<config xmlns:xc="urn:ietf:params:xml:ns:netconf:base:1.0">
+<ManagedElement xmlns="urn:com:ericsson:ecim:ComTop">
+<managedElementId>None</managedElementId>
+<GNBCUUPFunction xmlns="urn:com:ericsson:ecim:GNBCUUP">
+<gNBCUUPFunctionId>1</gNBCUUPFunctionId>
+<gNBId>None</gNBId>
+<gNBIdLength>26</gNBIdLength>
+<gtpuErrorIndDscp>40</gtpuErrorIndDscp>
+<pLMNIdList struct="PLMNId">
+<mcc>724</mcc>
+<mnc>None</mnc>
+</pLMNIdList>
+<EndpointResource>
+<endpointResourceId>1</endpointResourceId>
+<LocalIpEndpoint>
+<addressRef>ManagedElement=None,Transport=1,Router=NR_S1,InterfaceIPv4=1,AddressIPv4=1</addressRef>
+<interfaceList>NG</interfaceList>
+<interfaceList>S1</interfaceList>
+<interfaceList>X2</interfaceList>
+<interfaceList>XN</interfaceList>
+<localIpEndpointId>1</localIpEndpointId>
+</LocalIpEndpoint>
+</EndpointResource>
+<dcDlAggActTime>10</dcDlAggActTime>
+<dcDlAggExpiryTimer>100</dcDlAggExpiryTimer>
+<dlPdcpSpsTargetTimeLTE>25</dlPdcpSpsTargetTimeLTE>
+<dlPdcpSpsTargetTimeNR>25</dlPdcpSpsTargetTimeNR>
+<endcDataUsageReportEnabled>true</endcDataUsageReportEnabled>
+<endcDlNrRetProhibTimer>10</endcDlNrRetProhibTimer>
+<endcUlNrRetProhibTimer>100</endcUlNrRetProhibTimer>
+<endpointResourceRef>ManagedElement=None,GNBCUUPFunction=1,EndpointResource=1</endpointResourceRef>
+<s1GtpuEchoDscp>14</s1GtpuEchoDscp>
+<s1GtpuEchoEnable>false</s1GtpuEchoEnable>
+<x2EndcGtpuEchoDscp>14</x2EndcGtpuEchoDscp>
+<x2EndcGtpuEchoEnable>false</x2EndcGtpuEchoEnable>
+</GNBCUUPFunction>
+</ManagedElement>
+</config>
+</edit-config>
+</rpc>
+]]>]]>
+<rpc message-id="Closing" xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+<close-session></close-session>
+</rpc>
+]]>]]>

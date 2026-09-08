@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hello xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+<capabilities>
+<capability>urn:ietf:params:netconf:base:1.0</capability>
+</capabilities>
+</hello>
+]]>]]>
+<rpc message-id="1" xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+<edit-config>
+<target>
+<running />
+</target>
+<config xmlns:xc="urn:ietf:params:xml:ns:netconf:base:1.0">
+<ManagedElement xmlns="urn:com:ericsson:ecim:ComTop">
+<managedElementId>MHMS1_AM</managedElementId>
+<Transport>
+<transportId>1</transportId>
+<SctpProfile xmlns="urn:com:ericsson:ecim:RtnSctpProfile">
+<sctpProfileId>Node_Internal_F1</sctpProfileId>
+<alphaIndex>ALPHA_1_8TH</alphaIndex>
+<assocMaxRtx>20</assocMaxRtx>
+<betaIndex>BETA_1_4TH</betaIndex>
+<bundlingActivated>true</bundlingActivated>
+<bundlingAdaptiveActivated>true</bundlingAdaptiveActivated>
+<bundlingTimer>0</bundlingTimer>
+<cookieLife>60</cookieLife>
+<dscp>40</dscp>
+<hbMaxBurst>1</hbMaxBurst>
+<heartbeatActivated>true</heartbeatActivated>
+<heartbeatInterval>100</heartbeatInterval>
+<incCookieLife>30</incCookieLife>
+<initARWnd>16384</initARWnd>
+<initialHeartbeatInterval>500</initialHeartbeatInterval>
+<initRto>200</initRto>
+<maxActivateThr>65535</maxActivateThr>
+<maxBurst>4</maxBurst>
+<maxInitRt>8</maxInitRt>
+<maxInStreams>2</maxInStreams>
+<maxOutStreams>2</maxOutStreams>
+<maxRto>400</maxRto>
+<maxSctpPduSize>1480</maxSctpPduSize>
+<maxShutdownRt>5</maxShutdownRt>
+<minActivateThr>1</minActivateThr>
+<minRto>100</minRto>
+<noSwitchback>true</noSwitchback>
+<pathMaxRtx>10</pathMaxRtx>
+<primaryPathAvoidance>true</primaryPathAvoidance>
+<primaryPathMaxRtx>0</primaryPathMaxRtx>
+<sackTimer>10</sackTimer>
+<thrTransmitBuffer>48</thrTransmitBuffer>
+<thrTransmitBufferCongCeased>85</thrTransmitBufferCongCeased>
+<transmitBufferSize>64</transmitBufferSize>
+</SctpProfile>
+<SctpEndpoint xmlns="urn:com:ericsson:ecim:RtnSctp">
+<localIpAddress>ManagedElement=MHMS1_AM,Transport=1,Router=Node_Internal_F1,InterfaceIPv4=NRDU,AddressIPv4=1</localIpAddress>
+<portNumber>38472</portNumber>
+<sctpEndpointId>F1_NRDU</sctpEndpointId>
+<sctpProfile>ManagedElement=MHMS1_AM,Transport=1,SctpProfile=Node_Internal_F1</sctpProfile>
+</SctpEndpoint>
+<SctpEndpoint xmlns="urn:com:ericsson:ecim:RtnSctp">
+<localIpAddress>ManagedElement=MHMS1_AM,Transport=1,Router=Node_Internal_F1,InterfaceIPv4=NRCUCP,AddressIPv4=1</localIpAddress>
+<portNumber>38472</portNumber>
+<sctpEndpointId>F1_NRCUCP</sctpEndpointId>
+<sctpProfile>ManagedElement=MHMS1_AM,Transport=1,SctpProfile=Node_Internal_F1</sctpProfile>
+</SctpEndpoint>
+<SctpEndpoint xmlns="urn:com:ericsson:ecim:RtnSctp">
+<localIpAddress>ManagedElement=MHMS1_AM,Transport=1,Router=NR_X2,InterfaceIPv4=1,AddressIPv4=1</localIpAddress>
+<portNumber>36422</portNumber>
+<sctpEndpointId>2</sctpEndpointId>
+<sctpProfile>ManagedElement=MHMS1_AM,Transport=1,SctpProfile=1</sctpProfile>
+</SctpEndpoint>
+<SctpEndpoint xmlns="urn:com:ericsson:ecim:RtnSctp">
+<localIpAddress>ManagedElement=MHMS1_AM,Transport=1,Router=NR_X2,InterfaceIPv4=1,AddressIPv4=1</localIpAddress>
+<portNumber>38412</portNumber>
+<sctpEndpointId>NG</sctpEndpointId>
+<sctpProfile>ManagedElement=MHMS1_AM,Transport=1,SctpProfile=1</sctpProfile>
+</SctpEndpoint>
+<SctpEndpoint xmlns="urn:com:ericsson:ecim:RtnSctp">
+<localIpAddress>ManagedElement=MHMS1_AM,Transport=1,Router=NR_X2,InterfaceIPv4=1,AddressIPv4=1</localIpAddress>
+<portNumber>38422</portNumber>
+<sctpEndpointId>XN</sctpEndpointId>
+<sctpProfile>ManagedElement=MHMS1_AM,Transport=1,SctpProfile=1</sctpProfile>
+</SctpEndpoint>
+</Transport>
+</ManagedElement>
+</config>
+</edit-config>
+</rpc>
+]]>]]>
+<rpc message-id="Closing" xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+<close-session></close-session>
+</rpc>
+]]>]]>

@@ -1,0 +1,253 @@
+lt all
+confb+
+confd+
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_39250
+arfcnValueEUtranDl 39250
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_39450
+arfcnValueEUtranDl 39450
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=LMV821,EUtranFreqRelation=LTE_39250
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_39250
+cellReselectionPriority 4
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=LMV821,EUtranFreqRelation=LTE_39450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_39450
+cellReselectionPriority 4
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=LMV822,EUtranFreqRelation=LTE_39250
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_39250
+cellReselectionPriority 4
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=LMV822,EUtranFreqRelation=LTE_39450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_39450
+cellReselectionPriority 4
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=LMV823,EUtranFreqRelation=LTE_39250
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_39250
+cellReselectionPriority 4
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=LMV823,EUtranFreqRelation=LTE_39450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_39450
+cellReselectionPriority 4
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=OMV821,EUtranFreqRelation=LTE_39250
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_39250
+cellReselectionPriority 4
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=OMV821,EUtranFreqRelation=LTE_39450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_39450
+cellReselectionPriority 4
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=OMV822,EUtranFreqRelation=LTE_39250
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_39250
+cellReselectionPriority 4
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=OMV822,EUtranFreqRelation=LTE_39450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_39450
+cellReselectionPriority 4
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=OMV823,EUtranFreqRelation=LTE_39250
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_39250
+cellReselectionPriority 4
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=OMV823,EUtranFreqRelation=LTE_39450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_39450
+cellReselectionPriority 4
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=LMV821,EUtranFreqRelation=LTE_39250,EUtranCellRelation=LMV822
+neighborCellRef ENodeBFunction=1,EUtranCellTDD=LMV822
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=LMV821,EUtranFreqRelation=LTE_39250,EUtranCellRelation=LMV823
+neighborCellRef ENodeBFunction=1,EUtranCellTDD=LMV823
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=LMV821,EUtranFreqRelation=LTE_39450,EUtranCellRelation=OMV821
+neighborCellRef ENodeBFunction=1,EUtranCellTDD=OMV821
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=LMV821,EUtranFreqRelation=LTE_39450,EUtranCellRelation=OMV822
+neighborCellRef ENodeBFunction=1,EUtranCellTDD=OMV822
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=LMV821,EUtranFreqRelation=LTE_39450,EUtranCellRelation=OMV823
+neighborCellRef ENodeBFunction=1,EUtranCellTDD=OMV823
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=LMV822,EUtranFreqRelation=LTE_39250,EUtranCellRelation=LMV821
+neighborCellRef ENodeBFunction=1,EUtranCellTDD=LMV821
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=LMV822,EUtranFreqRelation=LTE_39250,EUtranCellRelation=LMV823
+neighborCellRef ENodeBFunction=1,EUtranCellTDD=LMV823
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=LMV822,EUtranFreqRelation=LTE_39450,EUtranCellRelation=OMV821
+neighborCellRef ENodeBFunction=1,EUtranCellTDD=OMV821
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=LMV822,EUtranFreqRelation=LTE_39450,EUtranCellRelation=OMV822
+neighborCellRef ENodeBFunction=1,EUtranCellTDD=OMV822
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=LMV822,EUtranFreqRelation=LTE_39450,EUtranCellRelation=OMV823
+neighborCellRef ENodeBFunction=1,EUtranCellTDD=OMV823
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=LMV823,EUtranFreqRelation=LTE_39250,EUtranCellRelation=LMV821
+neighborCellRef ENodeBFunction=1,EUtranCellTDD=LMV821
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=LMV823,EUtranFreqRelation=LTE_39250,EUtranCellRelation=LMV822
+neighborCellRef ENodeBFunction=1,EUtranCellTDD=LMV822
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=LMV823,EUtranFreqRelation=LTE_39450,EUtranCellRelation=OMV821
+neighborCellRef ENodeBFunction=1,EUtranCellTDD=OMV821
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=LMV823,EUtranFreqRelation=LTE_39450,EUtranCellRelation=OMV822
+neighborCellRef ENodeBFunction=1,EUtranCellTDD=OMV822
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=LMV823,EUtranFreqRelation=LTE_39450,EUtranCellRelation=OMV823
+neighborCellRef ENodeBFunction=1,EUtranCellTDD=OMV823
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=OMV821,EUtranFreqRelation=LTE_39250,EUtranCellRelation=LMV821
+neighborCellRef ENodeBFunction=1,EUtranCellTDD=LMV821
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=OMV821,EUtranFreqRelation=LTE_39250,EUtranCellRelation=LMV822
+neighborCellRef ENodeBFunction=1,EUtranCellTDD=LMV822
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=OMV821,EUtranFreqRelation=LTE_39250,EUtranCellRelation=LMV823
+neighborCellRef ENodeBFunction=1,EUtranCellTDD=LMV823
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=OMV821,EUtranFreqRelation=LTE_39450,EUtranCellRelation=OMV822
+neighborCellRef ENodeBFunction=1,EUtranCellTDD=OMV822
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=OMV821,EUtranFreqRelation=LTE_39450,EUtranCellRelation=OMV823
+neighborCellRef ENodeBFunction=1,EUtranCellTDD=OMV823
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=OMV822,EUtranFreqRelation=LTE_39250,EUtranCellRelation=LMV821
+neighborCellRef ENodeBFunction=1,EUtranCellTDD=LMV821
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=OMV822,EUtranFreqRelation=LTE_39250,EUtranCellRelation=LMV822
+neighborCellRef ENodeBFunction=1,EUtranCellTDD=LMV822
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=OMV822,EUtranFreqRelation=LTE_39250,EUtranCellRelation=LMV823
+neighborCellRef ENodeBFunction=1,EUtranCellTDD=LMV823
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=OMV822,EUtranFreqRelation=LTE_39450,EUtranCellRelation=OMV821
+neighborCellRef ENodeBFunction=1,EUtranCellTDD=OMV821
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=OMV822,EUtranFreqRelation=LTE_39450,EUtranCellRelation=OMV823
+neighborCellRef ENodeBFunction=1,EUtranCellTDD=OMV823
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=OMV823,EUtranFreqRelation=LTE_39250,EUtranCellRelation=LMV821
+neighborCellRef ENodeBFunction=1,EUtranCellTDD=LMV821
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=OMV823,EUtranFreqRelation=LTE_39250,EUtranCellRelation=LMV822
+neighborCellRef ENodeBFunction=1,EUtranCellTDD=LMV822
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=OMV823,EUtranFreqRelation=LTE_39250,EUtranCellRelation=LMV823
+neighborCellRef ENodeBFunction=1,EUtranCellTDD=LMV823
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=OMV823,EUtranFreqRelation=LTE_39450,EUtranCellRelation=OMV821
+neighborCellRef ENodeBFunction=1,EUtranCellTDD=OMV821
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellTDD=OMV823,EUtranFreqRelation=LTE_39450,EUtranCellRelation=OMV822
+neighborCellRef ENodeBFunction=1,EUtranCellTDD=OMV822
+sCellCandidate 2
+loadBalancing 2
+end

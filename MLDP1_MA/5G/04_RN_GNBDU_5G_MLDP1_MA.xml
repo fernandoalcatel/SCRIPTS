@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hello xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+<capabilities>
+<capability>urn:ietf:params:netconf:base:1.0</capability>
+</capabilities>
+</hello>
+]]>]]>
+<rpc message-id="1" xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+<edit-config>
+<target>
+<running />
+</target>
+<config xmlns:xc="urn:ietf:params:xml:ns:netconf:base:1.0">
+<ManagedElement xmlns="urn:com:ericsson:ecim:ComTop">
+<managedElementId>MLDP1_MA</managedElementId>
+<GNBDUFunction xmlns="urn:com:ericsson:ecim:GNBDU">
+<endpointResourceRef>ManagedElement=MLDP1_MA,GNBDUFunction=1,EndpointResource=1</endpointResourceRef>
+<gNBDUFunctionId>1</gNBDUFunctionId>
+<gNBDUId>1</gNBDUId>
+<gNBId>5392291</gNBId>
+<gNBIdLength>26</gNBIdLength>
+<EndpointResource>
+<endpointResourceId>1</endpointResourceId>
+<LocalSctpEndpoint>
+<interfaceUsed>F1</interfaceUsed>
+<localSctpEndpointId>1</localSctpEndpointId>
+<sctpEndpointRef>ManagedElement=MLDP1_MA,Transport=1,SctpEndpoint=F1_NRDU</sctpEndpointRef>
+</LocalSctpEndpoint>
+</EndpointResource>
+<TermPointToGNBCUCP>
+<administrativeState>UNLOCKED</administrativeState>
+<ipv4Address>169.254.42.42</ipv4Address>
+<ipv6Address>::</ipv6Address>
+<termPointToGNBCUCPId>1</termPointToGNBCUCPId>
+</TermPointToGNBCUCP>
+</GNBDUFunction>
+</ManagedElement>
+</config>
+</edit-config>
+</rpc>
+]]>]]>
+<rpc message-id="Closing" xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+<close-session></close-session>
+</rpc>
+]]>]]>

@@ -1,0 +1,141 @@
+lt all
+s+
+confb+
+uv gs_gsg=0
+gs+
+l mkdir ~/RELATION_CREATION/
+l mkdir ~/RELATION_CREATION/Logs/
+l mkdir ~/RELATION_CREATION/ERR_Logs/
+l mkdir ~/RELATION_CREATION/Logs/MCH31_MA
+l mkdir ~/RELATION_CREATION/ERR_Logs/MCH31_MA
+$date = `date +%Y%m%d_%H%M%S`
+$logfiledate = $date
+l+ ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt
+
+cr GNBCUCPFunction=1,NRNetwork=1
+crn GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+arfcnValueNRDl 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,NRFreqRelation=NR_627360
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,NRCellRelation=72411-5381721-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SCH312
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SCH311,NRFreqRelation=NR_627360
+end
+
+cr GNBCUCPFunction=1,NRNetwork=1
+crn GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+arfcnValueNRDl 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,NRFreqRelation=NR_627360
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,NRCellRelation=72411-5381721-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SCH313
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SCH311,NRFreqRelation=NR_627360
+end
+
+cr GNBCUCPFunction=1,NRNetwork=1
+crn GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+arfcnValueNRDl 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,NRFreqRelation=NR_627360
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,NRCellRelation=72411-5381721-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SCH311
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SCH312,NRFreqRelation=NR_627360
+end
+
+cr GNBCUCPFunction=1,NRNetwork=1
+crn GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+arfcnValueNRDl 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,NRFreqRelation=NR_627360
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,NRCellRelation=72411-5381721-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SCH313
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SCH312,NRFreqRelation=NR_627360
+end
+
+cr GNBCUCPFunction=1,NRNetwork=1
+crn GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+arfcnValueNRDl 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,NRFreqRelation=NR_627360
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,NRCellRelation=72411-5381721-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SCH311
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SCH313,NRFreqRelation=NR_627360
+end
+
+cr GNBCUCPFunction=1,NRNetwork=1
+crn GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+arfcnValueNRDl 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,NRFreqRelation=NR_627360
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,NRCellRelation=72411-5381721-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SCH312
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SCH313,NRFreqRelation=NR_627360
+end
+
+l-
+gs-
+confb-
+unset $0
+l+mmso ~/RELATION_CREATION/MCH31_MA/MCH31_MA-Commands_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/Parent MO not found/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/MoCardinalityViolation/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/ERROR\: invalid-value/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/ERROR\: unknown-attribute/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/ERROR\: operation-failed/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/Processing failure/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/Transaction failure/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/\!\!\!\! Attribute/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=$0"\n"}/MOs\ attempted/{a=$2;b=$5;if(a!=b || b==0) {s=s$0"\n";print s}}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l grep -i 'MoNotFoundException' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l echo "==========================================================================="
+l echo "          !!!!! Read the Following Error logs Care fully   !!!!!           "
+l echo "==========================================================================="
+l cat ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+$message = readinput(\n\n\t\t\t /\ \n\t\t\t/||\ \n\t\t\t ||\n\t\t\t ||\n\t\t\t ||\nRELATION SCRIPT EXECUTED. KINDLY VERIFY THE ERROR LOGS ABOVE\n\n\t\tPress Any to Continue...)
+l echo "logs saved in path:" ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt
+l echo "Error logs saved in path:" ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l-
+unset all
+

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hello xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+<capabilities>
+<capability>urn:ietf:params:netconf:base:1.0</capability>
+</capabilities>
+</hello>
+]]>]]>
+<rpc message-id="1" xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+<edit-config>
+<target>
+<running />
+</target>
+<config xmlns:xc="urn:ietf:params:xml:ns:netconf:base:1.0">
+<ManagedElement xmlns="urn:com:ericsson:ecim:ComTop">
+<managedElementId>MMV82_PA</managedElementId>
+<Equipment xmlns="urn:com:ericsson:ecim:ReqEquipment">
+<equipmentId>1</equipmentId>
+<Cabinet xmlns="urn:com:ericsson:ecim:ReqCabinet">
+<cabinetId>1</cabinetId>
+<smokeDetector>false</smokeDetector>
+<climateSystem>STANDARD</climateSystem>
+</Cabinet>
+<EcBus xmlns="urn:com:ericsson:ecim:ReqEcBus">
+<ecBusId>1</ecBusId>
+<ecBusConnectorRef>ManagedElement=MMV82_PA,Equipment=1,FieldReplaceableUnit=1</ecBusConnectorRef>
+</EcBus>
+<FieldReplaceableUnit xmlns="urn:com:ericsson:ecim:ReqFieldReplaceableUnit">
+<fieldReplaceableUnitId>1</fieldReplaceableUnitId>
+<administrativeState>UNLOCKED</administrativeState>
+<RiPort xmlns="urn:com:ericsson:ecim:ReqRiPort">
+<riPortId>A</riPortId>
+</RiPort>
+<RiPort xmlns="urn:com:ericsson:ecim:ReqRiPort">
+<riPortId>B</riPortId>
+</RiPort>
+<RiPort xmlns="urn:com:ericsson:ecim:ReqRiPort">
+<riPortId>C</riPortId>
+</RiPort>
+<RiPort xmlns="urn:com:ericsson:ecim:ReqRiPort">
+<riPortId>D</riPortId>
+</RiPort>
+<RiPort xmlns="urn:com:ericsson:ecim:ReqRiPort">
+<riPortId>E</riPortId>
+</RiPort>
+<RiPort xmlns="urn:com:ericsson:ecim:ReqRiPort">
+<riPortId>F</riPortId>
+</RiPort>
+<RiPort xmlns="urn:com:ericsson:ecim:ReqRiPort">
+<riPortId>G</riPortId>
+</RiPort>
+<RiPort xmlns="urn:com:ericsson:ecim:ReqRiPort">
+<riPortId>H</riPortId>
+</RiPort>
+<RiPort xmlns="urn:com:ericsson:ecim:ReqRiPort">
+<riPortId>J</riPortId>
+</RiPort>
+<SyncPort xmlns="urn:com:ericsson:ecim:ReqSyncPort">
+<syncPortId>SYNC</syncPortId>
+</SyncPort>
+</FieldReplaceableUnit>
+</Equipment>
+<EquipmentSupportFunction xmlns="urn:com:ericsson:ecim:ResEquipmentSupportFunction">
+<equipmentSupportFunctionId>1</equipmentSupportFunctionId>
+<supportSystemControl>true</supportSystemControl>
+</EquipmentSupportFunction>
+</ManagedElement>
+</config>
+</edit-config>
+</rpc>
+]]>]]>
+<rpc message-id="Closing" xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+<close-session></close-session>
+</rpc>
+]]>]]>

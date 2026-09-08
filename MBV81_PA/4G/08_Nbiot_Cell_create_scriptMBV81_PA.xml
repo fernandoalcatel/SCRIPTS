@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hello xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+<capabilities>
+<capability>urn:ietf:params:netconf:base:1.0</capability>
+</capabilities>
+</hello>
+]]>]]>
+<rpc message-id="1" xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+<edit-config>
+<target>
+<running />
+</target>
+<config xmlns:xc="urn:ietf:params:xml:ns:netconf:base:1.0">
+<ManagedElement xmlns="urn:com:ericsson:ecim:ComTop">
+<managedElementId>MBV81_PA</managedElementId>
+<ENodeBFunction xmlns:xc="urn:ietf:params:xml:ns:netconf:base:1.0">
+<eNodeBFunctionId>1</eNodeBFunctionId>
+
+
+
+<NbIotCell>
+<nbIotCellId>5BV811</nbIotCellId>
+<administrativeState>LOCKED</administrativeState>
+<cellBarred>BARRED</cellBarred>
+<cellId>151</cellId>
+<eutranCellRef>ManagedElement=MBV81_PA,ENodeBFunction=1,EUtranCellFDD=ZBV811</eutranCellRef>
+<nbIotCellType>NBIOT_GUARDBAND</nbIotCellType>
+<earfcndl>9510</earfcndl>
+<earfcnul>27510</earfcnul>
+<physicalLayerCellId>125</physicalLayerCellId>
+<sectorCarrierRef>ManagedElement=MBV81_PA,ENodeBFunction=1,SectorCarrier=ZBV811</sectorCarrierRef>
+<tac>21391</tac>
+<plmnIdList>
+<mcc>724</mcc>
+<mnc>11</mnc>
+<mncLength>2</mncLength>
+</plmnIdList>
+</NbIotCell>
+<NbIotCell>
+<nbIotCellId>5BV812</nbIotCellId>
+<administrativeState>LOCKED</administrativeState>
+<cellBarred>BARRED</cellBarred>
+<cellId>152</cellId>
+<eutranCellRef>ManagedElement=MBV81_PA,ENodeBFunction=1,EUtranCellFDD=ZBV812</eutranCellRef>
+<nbIotCellType>NBIOT_GUARDBAND</nbIotCellType>
+<earfcndl>9510</earfcndl>
+<earfcnul>27510</earfcnul>
+<physicalLayerCellId>133</physicalLayerCellId>
+<sectorCarrierRef>ManagedElement=MBV81_PA,ENodeBFunction=1,SectorCarrier=ZBV812</sectorCarrierRef>
+<tac>21391</tac>
+<plmnIdList>
+<mcc>724</mcc>
+<mnc>11</mnc>
+<mncLength>2</mncLength>
+</plmnIdList>
+</NbIotCell>
+<NbIotCell>
+<nbIotCellId>5BV813</nbIotCellId>
+<administrativeState>LOCKED</administrativeState>
+<cellBarred>BARRED</cellBarred>
+<cellId>153</cellId>
+<eutranCellRef>ManagedElement=MBV81_PA,ENodeBFunction=1,EUtranCellFDD=ZBV813</eutranCellRef>
+<nbIotCellType>NBIOT_GUARDBAND</nbIotCellType>
+<earfcndl>9510</earfcndl>
+<earfcnul>27510</earfcnul>
+<physicalLayerCellId>141</physicalLayerCellId>
+<sectorCarrierRef>ManagedElement=MBV81_PA,ENodeBFunction=1,SectorCarrier=ZBV813</sectorCarrierRef>
+<tac>21391</tac>
+<plmnIdList>
+<mcc>724</mcc>
+<mnc>11</mnc>
+<mncLength>2</mncLength>
+</plmnIdList>
+</NbIotCell>
+
+</ENodeBFunction>
+</ManagedElement>
+</config>
+</edit-config>
+</rpc>
+]]>]]>
+<rpc message-id="Closing" xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+<close-session></close-session>
+</rpc>
+]]>]]>

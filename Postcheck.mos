@@ -1,0 +1,65 @@
+lt all
+s+
+$date = `date +%y%m%d_%H%M`
+l+ /home/shared/80417128/Sessionlogforprepost/Postchecks/$nodename_Postcheck_$date.log
+
+#####Alarmes
+alt
+hget AlarmPort activeexternalalarm|administrativeState|alarmSlogan|Normallyopen|PerceivedSeverity|Userlabel
+lga 5d
+#####Radios
+sdir
+#####Cells
+st cell
+st sec
+hget ^EUtranCell.*DD= EUtranCellFDDId$|administrative|cellId$|dlChannelBandwidth$|earfcndl|earfcnul|operational|physicalLayerCellIdGroup$|physicalLayerSubCellId$|rachRootSequence$|tac$|ulChannelBandwidth|isDlOnly$
+hget ^NRCellDU pointAArfcnDlFdd|pointAArfcnUlFdd|^cellLocalId|rachRootSequence|bSChannelBwDL|bSChannelBwUL|nRTAC|bandlist$|ulChannelBandwidth|rachRootSequence|nRPCI$|bandList$
+hget ^NRSectorCarrier arfcn|frequency|bSChannelBw
+hget ^NRCellDU cellbarred|primaryplmnreserved|sectorcarrier|cellReservedForOperator|rachRootSequence|cellLocalId|pointAArfcnDlFdd|pointAArfcnUlFdd|ssbFrequency
+get . configuredmax
+#####MME - AMF
+hget TermPointToMme|TermPointToAmf state|ipaddress|name
+lhget TermPointToSGW localIpAddress|remoteIpAddress|echoPeerStatus
+#####Interference
+pmr -r 106,206 -m 1 | grep 'Int_RadioRecInterference'
+#####VSWR
+invrxb
+hget . vswr
+lh ru fui get vswr 1
+lh ru fui get vswr 2
+lh ru fui get vswr 3
+lh ru fui get vswr 4
+#####RET
+lst near
+hget retsubunit electricalantennatilt|iuantBaseStationId|iuantSectorId|userlabel|operational|maxtilt$|mintilt$
+#####Sincronismo
+sts
+st sync
+#####Traffic
+ue print -admitted
+hpget . pmEndcSetupScgUeAtt|pmEndcSetupScgUeSucc|pmEndcSetupUeAtt|pmEndcSetupUeSucc|pmRadioRaCbAttMsg2|pmRadioRacbpreambles|pmRadioRaCbSuccMsg3
+hpget . pmPrbUsedPdschN
+pmxet nrcellcu ACC_NrSaNgSigEstabSuccRate
+pmxh . pmHoPrepSuccLteinterF$|pmHoPrepAttLteinterF$|pmHoExeSuccLteinterF$|pmHoExeAttLteinterF$
+get . catm1SupportEnabled
+#####Software
+cvcu
+#####Vizinhas
+lpr EUtranCell.DD=.*,EUtranCellRelation=
+lpr ,UtranCellRelation=
+lpr EUtranCell.DD=.*,GUtranCellRelation=
+lpr ,NRCellRelation=
+lpr ,NRCellCU=.*,EUtranFreqRelation=
+lpr ,NRCellCU=.*,EUtranCellRelation=
+ 
+#####LK
+get lm=1
+license server
+ 
+#####Data volume
+pmxh EUtranCell.DD pmPdcpVolDlDrb$|pmPdcpVolUlDrb$ -m 1 -tz -3
+pmxh NRCellDU pmMacVolDl$|pmMacVolUl$ -m 1 -tz -3
+lpget . pmPdcpVolDlDrb$|pmPdcpVolUlDrb$
+lpget . pmPdcpVolDlDrbTransPlmn(1|2|3)
+
+l-

@@ -1,0 +1,72 @@
+
+! ===== 5STRS11 =====
+confb+
+gs+
+/////// Rilink 37 ///////
+cr Equipment=1,RiLink=37
+FieldReplaceableUnit=1,RiPort=K #riPortRef1
+FieldReplaceableUnit=AIR-37,RiPort=DATA_1 #riPortRef2
+lset Equipment=1,RiLink=37$ fronthaulDeviceLineRate 0
+lset Equipment=1,RiLink=37$ transportType 0
+/////// Rilink 39 ///////
+cr Equipment=1,RiLink=39
+FieldReplaceableUnit=1,RiPort=L #riPortRef1
+FieldReplaceableUnit=AIR-39,RiPort=DATA_1 #riPortRef2
+lset Equipment=1,RiLink=39$ fronthaulDeviceLineRate 0
+lset Equipment=1,RiLink=39$ transportType 0
+/////// Rilink 41 ///////
+cr Equipment=1,RiLink=41
+FieldReplaceableUnit=1,RiPort=M #riPortRef1
+FieldReplaceableUnit=AIR-41,RiPort=DATA_1 #riPortRef2
+lset Equipment=1,RiLink=41$ fronthaulDeviceLineRate 0
+lset Equipment=1,RiLink=41$ transportType 0
+gs-
+confb-
+
+! ===== 5STRS12 =====
+confb+
+gs+
+/////// Rilink 39 ///////
+cr Equipment=1,RiLink=39
+FieldReplaceableUnit=1,RiPort=L #riPortRef1
+FieldReplaceableUnit=AIR-39,RiPort=DATA_1 #riPortRef2
+lset Equipment=1,RiLink=39$ fronthaulDeviceLineRate 0
+lset Equipment=1,RiLink=39$ transportType 0
+/////// Rilink 39 ///////
+cr Equipment=1,RiLink=39
+FieldReplaceableUnit=1,RiPort=L #riPortRef1
+FieldReplaceableUnit=AIR-39,RiPort=DATA_1 #riPortRef2
+lset Equipment=1,RiLink=39$ fronthaulDeviceLineRate 0
+lset Equipment=1,RiLink=39$ transportType 0
+/////// Rilink 41 ///////
+cr Equipment=1,RiLink=41
+FieldReplaceableUnit=1,RiPort=M #riPortRef1
+FieldReplaceableUnit=AIR-41,RiPort=DATA_1 #riPortRef2
+lset Equipment=1,RiLink=41$ fronthaulDeviceLineRate 0
+lset Equipment=1,RiLink=41$ transportType 0
+gs-
+confb-
+
+! ===== 5STRS13 =====
+confb+
+gs+
+/////// Rilink 41 ///////
+cr Equipment=1,RiLink=41
+FieldReplaceableUnit=1,RiPort=M #riPortRef1
+FieldReplaceableUnit=AIR-41,RiPort=DATA_1 #riPortRef2
+lset Equipment=1,RiLink=41$ fronthaulDeviceLineRate 0
+lset Equipment=1,RiLink=41$ transportType 0
+/////// Rilink 39 ///////
+cr Equipment=1,RiLink=39
+FieldReplaceableUnit=1,RiPort=L #riPortRef1
+FieldReplaceableUnit=AIR-39,RiPort=DATA_1 #riPortRef2
+lset Equipment=1,RiLink=39$ fronthaulDeviceLineRate 0
+lset Equipment=1,RiLink=39$ transportType 0
+/////// Rilink 41 ///////
+cr Equipment=1,RiLink=41
+FieldReplaceableUnit=1,RiPort=M #riPortRef1
+FieldReplaceableUnit=AIR-41,RiPort=DATA_1 #riPortRef2
+lset Equipment=1,RiLink=41$ fronthaulDeviceLineRate 0
+lset Equipment=1,RiLink=41$ transportType 0
+gs-
+confb-

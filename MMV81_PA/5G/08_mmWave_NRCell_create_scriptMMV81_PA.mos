@@ -1,0 +1,143 @@
+/////// RRU ////////////////////////////////////////////////////////////////////////
+crn Equipment=1,FieldReplaceableUnit=AIR-37
+administrativeState 1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-37,Transceiver=1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-37,RiPort=DATA_1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-37,RiPort=DATA_2
+end
+////////////SEF//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn NodeSupport=1,SectorEquipmentFunction=19
+administrativeState 1
+rfBranchRef Equipment=1,FieldReplaceableUnit=AIR-37,Transceiver=1
+end
+////// NRSectorCarrier=5SMV811 /////
+crn GNBDUFunction=1,NRSectorCarrier=5SMV811
+arfcnDL 630000
+arfcnUL 630000
+bSChannelBwDL 100
+bSChannelBwUL 100
+sectorEquipmentFunctionRef SectorEquipmentFunction=19
+administrativeState 0
+configuredMaxTxPower 200000
+txDirection 0
+noOfRxAntennas 0
+noOfTxAntennas 0
+end
+////// NRCellDU=5SMV811 /////
+crn GNBDUFunction=1,NRCellDU=5SMV811
+cellLocalId 591
+nRPCI 266
+nRTAC 151891
+rachRootSequence 81
+pLMNIdList mcc=724,mnc=11
+nRSectorCarrierRef GNBDUFunction=1,NRSectorCarrier=5SMV811
+administrativeState 0
+cellBarred 0
+cellReservedForOperator 0
+rachPreambleFormat 1
+subCarrierSpacing 30
+ssbSubCarrierSpacing 30
+end
+////// NRCellCU=5SMV811 /////
+crn GNBCUCPFunction=1,NRCellCU=5SMV811
+cellLocalId 591
+end
+
+/////// RRU ////////////////////////////////////////////////////////////////////////
+crn Equipment=1,FieldReplaceableUnit=AIR-39
+administrativeState 1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-39,Transceiver=1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-39,RiPort=DATA_1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-39,RiPort=DATA_2
+end
+////////////SEF//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn NodeSupport=1,SectorEquipmentFunction=20
+administrativeState 1
+rfBranchRef Equipment=1,FieldReplaceableUnit=AIR-39,Transceiver=1
+end
+////// NRSectorCarrier=5SMV812 /////
+crn GNBDUFunction=1,NRSectorCarrier=5SMV812
+arfcnDL 630000
+arfcnUL 630000
+bSChannelBwDL 100
+bSChannelBwUL 100
+sectorEquipmentFunctionRef SectorEquipmentFunction=20
+administrativeState 0
+configuredMaxTxPower 200000
+txDirection 0
+noOfRxAntennas 0
+noOfTxAntennas 0
+end
+////// NRCellDU=5SMV812 /////
+crn GNBDUFunction=1,NRCellDU=5SMV812
+cellLocalId 592
+nRPCI 274
+nRTAC 151891
+rachRootSequence 97
+pLMNIdList mcc=724,mnc=11
+nRSectorCarrierRef GNBDUFunction=1,NRSectorCarrier=5SMV812
+administrativeState 0
+cellBarred 0
+cellReservedForOperator 0
+rachPreambleFormat 1
+subCarrierSpacing 30
+ssbSubCarrierSpacing 30
+end
+////// NRCellCU=5SMV812 /////
+crn GNBCUCPFunction=1,NRCellCU=5SMV812
+cellLocalId 592
+end
+
+/////// RRU ////////////////////////////////////////////////////////////////////////
+crn Equipment=1,FieldReplaceableUnit=AIR-41
+administrativeState 1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-41,Transceiver=1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-41,RiPort=DATA_1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-41,RiPort=DATA_2
+end
+////////////SEF//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn NodeSupport=1,SectorEquipmentFunction=21
+administrativeState 1
+rfBranchRef Equipment=1,FieldReplaceableUnit=AIR-41,Transceiver=1
+end
+////// NRSectorCarrier=5SMV813 /////
+crn GNBDUFunction=1,NRSectorCarrier=5SMV813
+arfcnDL 630000
+arfcnUL 630000
+bSChannelBwDL 100
+bSChannelBwUL 100
+sectorEquipmentFunctionRef SectorEquipmentFunction=21
+administrativeState 0
+configuredMaxTxPower 200000
+txDirection 0
+noOfRxAntennas 0
+noOfTxAntennas 0
+end
+////// NRCellDU=5SMV813 /////
+crn GNBDUFunction=1,NRCellDU=5SMV813
+cellLocalId 593
+nRPCI 282
+nRTAC 151891
+rachRootSequence 13
+pLMNIdList mcc=724,mnc=11
+nRSectorCarrierRef GNBDUFunction=1,NRSectorCarrier=5SMV813
+administrativeState 0
+cellBarred 0
+cellReservedForOperator 0
+rachPreambleFormat 1
+subCarrierSpacing 30
+ssbSubCarrierSpacing 30
+end
+////// NRCellCU=5SMV813 /////
+crn GNBCUCPFunction=1,NRCellCU=5SMV813
+cellLocalId 593
+end

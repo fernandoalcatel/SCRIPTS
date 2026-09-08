@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hello xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+<capabilities>
+<capability>urn:ietf:params:netconf:base:1.0</capability>
+</capabilities>
+</hello>
+]]>]]>
+<rpc message-id="1" xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+<edit-config>
+<target>
+<running />
+</target>
+<config xmlns:xc="urn:ietf:params:xml:ns:netconf:base:1.0">
+<ManagedElement xmlns="urn:com:ericsson:ecim:ComTop">
+<managedElementId>MHMS1_AM</managedElementId>
+<ENodeBFunction xmlns:xc="urn:ietf:params:xml:ns:netconf:base:1.0">
+<eNodeBFunctionId>1</eNodeBFunctionId>
+<NbIotCell>
+<nbIotCellId>5HMS11</nbIotCellId>
+<administrativeState>LOCKED</administrativeState>
+<cellBarred>BARRED</cellBarred>
+<cellId>151</cellId>
+<eutranCellRef>ManagedElement=MHMS1_AM,ENodeBFunction=1,EUtranCellFDD=ZHMS11</eutranCellRef>
+<nbIotCellType>NBIOT_GUARDBAND</nbIotCellType>
+<earfcndl>9510</earfcndl>
+<earfcnul>27510</earfcnul>
+<physicalLayerCellId>198</physicalLayerCellId>
+<sectorCarrierRef>ManagedElement=MHMS1_AM,ENodeBFunction=1,SectorCarrier=ZHMS11</sectorCarrierRef>
+<tac>22292</tac>
+<plmnIdList>
+<mcc>724</mcc>
+<mnc>11</mnc>
+<mncLength>2</mncLength>
+</plmnIdList>
+</NbIotCell>
+<NbIotCell>
+<nbIotCellId>5HMS12</nbIotCellId>
+<administrativeState>LOCKED</administrativeState>
+<cellBarred>BARRED</cellBarred>
+<cellId>152</cellId>
+<eutranCellRef>ManagedElement=MHMS1_AM,ENodeBFunction=1,EUtranCellFDD=ZHMS12</eutranCellRef>
+<nbIotCellType>NBIOT_GUARDBAND</nbIotCellType>
+<earfcndl>9510</earfcndl>
+<earfcnul>27510</earfcnul>
+<physicalLayerCellId>206</physicalLayerCellId>
+<sectorCarrierRef>ManagedElement=MHMS1_AM,ENodeBFunction=1,SectorCarrier=ZHMS12</sectorCarrierRef>
+<tac>22292</tac>
+<plmnIdList>
+<mcc>724</mcc>
+<mnc>11</mnc>
+<mncLength>2</mncLength>
+</plmnIdList>
+</NbIotCell>
+<NbIotCell>
+<nbIotCellId>5HMS13</nbIotCellId>
+<administrativeState>LOCKED</administrativeState>
+<cellBarred>BARRED</cellBarred>
+<cellId>153</cellId>
+<eutranCellRef>ManagedElement=MHMS1_AM,ENodeBFunction=1,EUtranCellFDD=ZHMS13</eutranCellRef>
+<nbIotCellType>NBIOT_GUARDBAND</nbIotCellType>
+<earfcndl>9510</earfcndl>
+<earfcnul>27510</earfcnul>
+<physicalLayerCellId>214</physicalLayerCellId>
+<sectorCarrierRef>ManagedElement=MHMS1_AM,ENodeBFunction=1,SectorCarrier=ZHMS13</sectorCarrierRef>
+<tac>22292</tac>
+<plmnIdList>
+<mcc>724</mcc>
+<mnc>11</mnc>
+<mncLength>2</mncLength>
+</plmnIdList>
+</NbIotCell>
+</ENodeBFunction>
+</ManagedElement>
+</config>
+</edit-config>
+</rpc>
+]]>]]>
+<rpc message-id="Closing" xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+<close-session></close-session>
+</rpc>
+]]>]]>

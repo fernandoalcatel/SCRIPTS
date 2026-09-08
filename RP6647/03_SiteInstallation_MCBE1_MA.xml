@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<RbsSiteInstallationFile xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="SiteInstallation.xsd">
+<Format revision="K" />
+<InstallationData logicalName="MCBE1_MA" tnPort="TN_IDL_B" vlanId="3690">
+<OamIpConfigurationData defaultRouter0="172.29.191.168" ipAddress="172.29.191.169" subnetMask="255.255.255.254" />
+<SmrsData summaryFilePath="" address="" />
+</InstallationData>
+</RbsSiteInstallationFile>

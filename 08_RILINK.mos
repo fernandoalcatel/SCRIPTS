@@ -1,0 +1,8 @@
+
+
+/////// Rilink 13 ///////
+cr Equipment=1,RiLink=13
+FieldReplaceableUnit=1,RiPort=A #riPortRef1
+FieldReplaceableUnit=RRU-13,RiPort=DATA_1 #riPortRef2
+lset Equipment=1,RiLink=13$ fronthaulDeviceLineRate 0
+lset Equipment=1,RiLink=13$ transportType 0

@@ -1,0 +1,1191 @@
+lt all
+s+
+confb+
+uv gs_gsg=0
+gs+
+l mkdir ~/RELATION_CREATION/
+l mkdir ~/RELATION_CREATION/Logs/
+l mkdir ~/RELATION_CREATION/ERR_Logs/
+l mkdir ~/RELATION_CREATION/Logs/MCH31_MA
+l mkdir ~/RELATION_CREATION/ERR_Logs/MCH31_MA
+$date = `date +%Y%m%d_%H%M%S`
+$logfiledate = $date
+l+ ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+localCellId 591
+physicalLayerCellIdGroup 113
+physicalLayerSubCellId 2
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-591
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+localCellId 592
+physicalLayerCellIdGroup 116
+physicalLayerSubCellId 1
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-592
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+localCellId 593
+physicalLayerCellIdGroup 119
+physicalLayerSubCellId 0
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-593
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+localCellId 591
+physicalLayerCellIdGroup 113
+physicalLayerSubCellId 2
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-591
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+localCellId 592
+physicalLayerCellIdGroup 116
+physicalLayerSubCellId 1
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-592
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+localCellId 593
+physicalLayerCellIdGroup 119
+physicalLayerSubCellId 0
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-593
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+localCellId 591
+physicalLayerCellIdGroup 113
+physicalLayerSubCellId 2
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-591
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+localCellId 592
+physicalLayerCellIdGroup 116
+physicalLayerSubCellId 1
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-592
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+localCellId 593
+physicalLayerCellIdGroup 119
+physicalLayerSubCellId 0
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-593
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+localCellId 591
+physicalLayerCellIdGroup 113
+physicalLayerSubCellId 2
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-591
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+localCellId 592
+physicalLayerCellIdGroup 116
+physicalLayerSubCellId 1
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-592
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+localCellId 593
+physicalLayerCellIdGroup 119
+physicalLayerSubCellId 0
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-593
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+localCellId 591
+physicalLayerCellIdGroup 113
+physicalLayerSubCellId 2
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-591
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+localCellId 592
+physicalLayerCellIdGroup 116
+physicalLayerSubCellId 1
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-592
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+localCellId 593
+physicalLayerCellIdGroup 119
+physicalLayerSubCellId 0
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-593
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+localCellId 591
+physicalLayerCellIdGroup 113
+physicalLayerSubCellId 2
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-591
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+localCellId 592
+physicalLayerCellIdGroup 116
+physicalLayerSubCellId 1
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-592
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+localCellId 593
+physicalLayerCellIdGroup 119
+physicalLayerSubCellId 0
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-593
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+localCellId 591
+physicalLayerCellIdGroup 113
+physicalLayerSubCellId 2
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-591
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+localCellId 592
+physicalLayerCellIdGroup 116
+physicalLayerSubCellId 1
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-592
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+localCellId 593
+physicalLayerCellIdGroup 119
+physicalLayerSubCellId 0
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-593
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+localCellId 591
+physicalLayerCellIdGroup 113
+physicalLayerSubCellId 2
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-591
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+localCellId 592
+physicalLayerCellIdGroup 116
+physicalLayerSubCellId 1
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-592
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+localCellId 593
+physicalLayerCellIdGroup 119
+physicalLayerSubCellId 0
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-593
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+localCellId 591
+physicalLayerCellIdGroup 113
+physicalLayerSubCellId 2
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-591
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+localCellId 592
+physicalLayerCellIdGroup 116
+physicalLayerSubCellId 1
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-592
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+localCellId 593
+physicalLayerCellIdGroup 119
+physicalLayerSubCellId 0
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-593
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+localCellId 591
+physicalLayerCellIdGroup 113
+physicalLayerSubCellId 2
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-591
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+localCellId 592
+physicalLayerCellIdGroup 116
+physicalLayerSubCellId 1
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-592
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+localCellId 593
+physicalLayerCellIdGroup 119
+physicalLayerSubCellId 0
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-593
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+localCellId 591
+physicalLayerCellIdGroup 113
+physicalLayerSubCellId 2
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-591
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+localCellId 592
+physicalLayerCellIdGroup 116
+physicalLayerSubCellId 1
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-592
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+localCellId 593
+physicalLayerCellIdGroup 119
+physicalLayerSubCellId 0
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-593
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+localCellId 591
+physicalLayerCellIdGroup 113
+physicalLayerSubCellId 2
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-591
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+localCellId 592
+physicalLayerCellIdGroup 116
+physicalLayerSubCellId 1
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-592
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+localCellId 593
+physicalLayerCellIdGroup 119
+physicalLayerSubCellId 0
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-593
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+end
+
+l-
+gs-
+confb-
+unset $0
+l+mmso ~/RELATION_CREATION/MCH31_MA/MCH31_MA-Commands_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/Parent MO not found/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/MoCardinalityViolation/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/ERROR\: invalid-value/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/ERROR\: unknown-attribute/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/ERROR\: operation-failed/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/Processing failure/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/Transaction failure/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/\!\!\!\! Attribute/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=$0"\n"}/MOs\ attempted/{a=$2;b=$5;if(a!=b || b==0) {s=s$0"\n";print s}}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l grep -i 'MoNotFoundException' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l echo "==========================================================================="
+l echo "          !!!!! Read the Following Error logs Care fully   !!!!!           "
+l echo "==========================================================================="
+l cat ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+$message = readinput(\n\n\t\t\t /\ \n\t\t\t/||\ \n\t\t\t ||\n\t\t\t ||\n\t\t\t ||\nRELATION SCRIPT EXECUTED. KINDLY VERIFY THE ERROR LOGS ABOVE\n\n\t\tPress Any to Continue...)
+l echo "logs saved in path:" ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt
+l echo "Error logs saved in path:" ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l-
+unset all
+

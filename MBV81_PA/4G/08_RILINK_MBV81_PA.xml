@@ -1,0 +1,62 @@
+/////// Rilink 31 ///////
+cr Equipment=1,RiLink=31
+FieldReplaceableUnit=1,RiPort=D #riPortRef1
+FieldReplaceableUnit=RRU-31,RiPort=DATA_1 #riPortRef2
+lset Equipment=1,RiLink=31$ fronthaulDeviceLineRate 0
+lset Equipment=1,RiLink=31$ transportType 0
+
+/////// Rilink 33 ///////
+cr Equipment=1,RiLink=33
+FieldReplaceableUnit=1,RiPort=E #riPortRef1
+FieldReplaceableUnit=RRU-33,RiPort=DATA_1 #riPortRef2
+lset Equipment=1,RiLink=33$ fronthaulDeviceLineRate 0
+lset Equipment=1,RiLink=33$ transportType 0
+
+/////// Rilink 35 ///////
+cr Equipment=1,RiLink=35
+FieldReplaceableUnit=1,RiPort=F #riPortRef1
+FieldReplaceableUnit=RRU-35,RiPort=DATA_1 #riPortRef2
+lset Equipment=1,RiLink=35$ fronthaulDeviceLineRate 0
+lset Equipment=1,RiLink=35$ transportType 0
+
+/////// Rilink 19 ///////
+cr Equipment=1,RiLink=19
+FieldReplaceableUnit=1,RiPort=D #riPortRef1
+FieldReplaceableUnit=RRU-19,RiPort=DATA_1 #riPortRef2
+lset Equipment=1,RiLink=19$ fronthaulDeviceLineRate 0
+lset Equipment=1,RiLink=19$ transportType 0
+
+/////// Rilink 21 ///////
+cr Equipment=1,RiLink=21
+FieldReplaceableUnit=1,RiPort=E #riPortRef1
+FieldReplaceableUnit=RRU-21,RiPort=DATA_1 #riPortRef2
+lset Equipment=1,RiLink=21$ fronthaulDeviceLineRate 0
+lset Equipment=1,RiLink=21$ transportType 0
+
+/////// Rilink 23 ///////
+cr Equipment=1,RiLink=23
+FieldReplaceableUnit=1,RiPort=F #riPortRef1
+FieldReplaceableUnit=RRU-23,RiPort=DATA_1 #riPortRef2
+lset Equipment=1,RiLink=23$ fronthaulDeviceLineRate 0
+lset Equipment=1,RiLink=23$ transportType 0
+
+/////// Rilink 25 ///////
+cr Equipment=1,RiLink=25
+FieldReplaceableUnit=1,RiPort=G #riPortRef1
+FieldReplaceableUnit=RRU-25,RiPort=DATA_1 #riPortRef2
+lset Equipment=1,RiLink=25$ fronthaulDeviceLineRate 0
+lset Equipment=1,RiLink=25$ transportType 0
+
+/////// Rilink 27 ///////
+cr Equipment=1,RiLink=27
+FieldReplaceableUnit=1,RiPort=H #riPortRef1
+FieldReplaceableUnit=RRU-27,RiPort=DATA_1 #riPortRef2
+lset Equipment=1,RiLink=27$ fronthaulDeviceLineRate 0
+lset Equipment=1,RiLink=27$ transportType 0
+
+/////// Rilink 29 ///////
+cr Equipment=1,RiLink=29
+FieldReplaceableUnit=1,RiPort=J #riPortRef1
+FieldReplaceableUnit=RRU-29,RiPort=DATA_1 #riPortRef2
+lset Equipment=1,RiLink=29$ fronthaulDeviceLineRate 0
+lset Equipment=1,RiLink=29$ transportType 0

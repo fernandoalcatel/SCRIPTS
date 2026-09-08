@@ -1,0 +1,4122 @@
+lt all
+s+
+confb+
+uv gs_gsg=0
+gs+
+l mkdir ~/RELATION_CREATION/
+l mkdir ~/RELATION_CREATION/Logs/
+l mkdir ~/RELATION_CREATION/ERR_Logs/
+l mkdir ~/RELATION_CREATION/Logs/MCH31_MA
+l mkdir ~/RELATION_CREATION/ERR_Logs/MCH31_MA
+$date = `date +%Y%m%d_%H%M%S`
+$logfiledate = $date
+l+ ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH311
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH311
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH311
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH312
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH312
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH312
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH313
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH313
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH313
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH311
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH311
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH311
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH312
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH312
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH312
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH313
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH313
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH313
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH311
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH311
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH311
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH312
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH312
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH312
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH313
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH313
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH313
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH311
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH311
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH311
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH312
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH312
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH312
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH313
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+arfcnValueEUtranDl 3375
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,EUtranFreqRelation=LTE_3375
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_3375
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,EUtranFreqRelation=LTE_3375,EUtranCellRelation=QCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=QCH313
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+arfcnValueEUtranDl 450
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,EUtranFreqRelation=LTE_450
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_450
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,EUtranFreqRelation=LTE_450,EUtranCellRelation=UCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=UCH313
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+arfcnValueEUtranDl 1800
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,EUtranFreqRelation=LTE_1800
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_1800
+cellReselectionPriority  5
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,EUtranFreqRelation=LTE_1800,EUtranCellRelation=VCH313
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=VCH313
+sCellCandidate 1
+loadBalancing 1
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH311
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH311
+sCellCandidate 2
+loadBalancing 2
+end
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority  4
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZCH312
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZCH312
+sCellCandidate 2
+loadBalancing 2
+end
+
+l-
+gs-
+confb-
+unset $0
+l+mmso ~/RELATION_CREATION/MCH31_MA/MCH31_MA-Commands_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/Parent MO not found/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/MoCardinalityViolation/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/ERROR\: invalid-value/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/ERROR\: unknown-attribute/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/ERROR\: operation-failed/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/Processing failure/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/Transaction failure/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/\!\!\!\! Attribute/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=$0"\n"}/MOs\ attempted/{a=$2;b=$5;if(a!=b || b==0) {s=s$0"\n";print s}}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l grep -i 'MoNotFoundException' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l echo "==========================================================================="
+l echo "          !!!!! Read the Following Error logs Care fully   !!!!!           "
+l echo "==========================================================================="
+l cat ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+$message = readinput(\n\n\t\t\t /\ \n\t\t\t/||\ \n\t\t\t ||\n\t\t\t ||\n\t\t\t ||\nRELATION SCRIPT EXECUTED. KINDLY VERIFY THE ERROR LOGS ABOVE\n\n\t\tPress Any to Continue...)
+l echo "logs saved in path:" ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt
+l echo "Error logs saved in path:" ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l-
+unset all
+
+lt all
+s+
+confb+
+uv gs_gsg=0
+gs+
+l mkdir ~/RELATION_CREATION/
+l mkdir ~/RELATION_CREATION/Logs/
+l mkdir ~/RELATION_CREATION/ERR_Logs/
+l mkdir ~/RELATION_CREATION/Logs/MCH31_MA
+l mkdir ~/RELATION_CREATION/ERR_Logs/MCH31_MA
+$date = `date +%Y%m%d_%H%M%S`
+$logfiledate = $date
+l+ ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+localCellId 591
+physicalLayerCellIdGroup 113
+physicalLayerSubCellId 2
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-591
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+localCellId 592
+physicalLayerCellIdGroup 116
+physicalLayerSubCellId 1
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-592
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+localCellId 593
+physicalLayerCellIdGroup 119
+physicalLayerSubCellId 0
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH311,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-593
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+localCellId 591
+physicalLayerCellIdGroup 113
+physicalLayerSubCellId 2
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-591
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+localCellId 592
+physicalLayerCellIdGroup 116
+physicalLayerSubCellId 1
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-592
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+localCellId 593
+physicalLayerCellIdGroup 119
+physicalLayerSubCellId 0
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH312,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-593
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+localCellId 591
+physicalLayerCellIdGroup 113
+physicalLayerSubCellId 2
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-591
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+localCellId 592
+physicalLayerCellIdGroup 116
+physicalLayerSubCellId 1
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-592
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+localCellId 593
+physicalLayerCellIdGroup 119
+physicalLayerSubCellId 0
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=QCH313,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-593
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+localCellId 591
+physicalLayerCellIdGroup 113
+physicalLayerSubCellId 2
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-591
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+localCellId 592
+physicalLayerCellIdGroup 116
+physicalLayerSubCellId 1
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-592
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+localCellId 593
+physicalLayerCellIdGroup 119
+physicalLayerSubCellId 0
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH311,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-593
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+localCellId 591
+physicalLayerCellIdGroup 113
+physicalLayerSubCellId 2
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-591
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+localCellId 592
+physicalLayerCellIdGroup 116
+physicalLayerSubCellId 1
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-592
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+localCellId 593
+physicalLayerCellIdGroup 119
+physicalLayerSubCellId 0
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH312,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-593
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+localCellId 591
+physicalLayerCellIdGroup 113
+physicalLayerSubCellId 2
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-591
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+localCellId 592
+physicalLayerCellIdGroup 116
+physicalLayerSubCellId 1
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-592
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+localCellId 593
+physicalLayerCellIdGroup 119
+physicalLayerSubCellId 0
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=UCH313,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-593
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+localCellId 591
+physicalLayerCellIdGroup 113
+physicalLayerSubCellId 2
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-591
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+localCellId 592
+physicalLayerCellIdGroup 116
+physicalLayerSubCellId 1
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-592
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+localCellId 593
+physicalLayerCellIdGroup 119
+physicalLayerSubCellId 0
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH311,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-593
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+localCellId 591
+physicalLayerCellIdGroup 113
+physicalLayerSubCellId 2
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-591
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+localCellId 592
+physicalLayerCellIdGroup 116
+physicalLayerSubCellId 1
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-592
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+localCellId 593
+physicalLayerCellIdGroup 119
+physicalLayerSubCellId 0
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH312,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-593
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+localCellId 591
+physicalLayerCellIdGroup 113
+physicalLayerSubCellId 2
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-591
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+localCellId 592
+physicalLayerCellIdGroup 116
+physicalLayerSubCellId 1
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-592
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+localCellId 593
+physicalLayerCellIdGroup 119
+physicalLayerSubCellId 0
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=VCH313,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-593
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+localCellId 591
+physicalLayerCellIdGroup 113
+physicalLayerSubCellId 2
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-591
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+localCellId 592
+physicalLayerCellIdGroup 116
+physicalLayerSubCellId 1
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-592
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+localCellId 593
+physicalLayerCellIdGroup 119
+physicalLayerSubCellId 0
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH311,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-593
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+localCellId 591
+physicalLayerCellIdGroup 113
+physicalLayerSubCellId 2
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-591
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+localCellId 592
+physicalLayerCellIdGroup 116
+physicalLayerSubCellId 1
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-592
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+localCellId 593
+physicalLayerCellIdGroup 119
+physicalLayerSubCellId 0
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH312,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-593
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+localCellId 591
+physicalLayerCellIdGroup 113
+physicalLayerSubCellId 2
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-591
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-591
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+localCellId 592
+physicalLayerCellIdGroup 116
+physicalLayerSubCellId 1
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-592
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-592
+end
+
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721
+gNodeBId 5381721
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=11,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,TermPointToGNB=72411-0000005381721
+ipAddress 10.1.40.207
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+localCellId 593
+physicalLayerCellIdGroup 119
+physicalLayerSubCellId 0
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZCH313,GUtranFreqRelation=NR_627360,GUtranCellRelation=72411-0000005381721-593
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72411-0000005381721,ExternalGUtranCell=72411-0000005381721-593
+end
+
+l-
+gs-
+confb-
+unset $0
+l+mmso ~/RELATION_CREATION/MCH31_MA/MCH31_MA-Commands_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/Parent MO not found/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/MoCardinalityViolation/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/ERROR\: invalid-value/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/ERROR\: unknown-attribute/{prlt all
+s+
+confb+
+uv gs_gsg=0
+gs+
+l mkdir ~/RELATION_CREATION/
+l mkdir ~/RELATION_CREATION/Logs/
+l mkdir ~/RELATION_CREATION/ERR_Logs/
+l mkdir ~/RELATION_CREATION/Logs/MCH31_MA
+l mkdir ~/RELATION_CREATION/ERR_Logs/MCH31_MA
+$date = `date +%Y%m%d_%H%M%S`
+$logfiledate = $date
+l+ ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3375
+arfcnValueEUtranDl 3375
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,EUtranFreqRelation=LTE_3375
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3375
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-101
+cellLocalId 101
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,EUtranCellRelation=72411-381721-101
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-101
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3375
+arfcnValueEUtranDl 3375
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,EUtranFreqRelation=LTE_3375
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3375
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-102
+cellLocalId 102
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,EUtranCellRelation=72411-381721-102
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-102
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3375
+arfcnValueEUtranDl 3375
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,EUtranFreqRelation=LTE_3375
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3375
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-103
+cellLocalId 103
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,EUtranCellRelation=72411-381721-103
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-103
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=450
+arfcnValueEUtranDl 450
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,EUtranFreqRelation=LTE_450
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=450
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-11
+cellLocalId 11
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,EUtranCellRelation=72411-381721-11
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-11
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=450
+arfcnValueEUtranDl 450
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,EUtranFreqRelation=LTE_450
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=450
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-12
+cellLocalId 12
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,EUtranCellRelation=72411-381721-12
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-12
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=450
+arfcnValueEUtranDl 450
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,EUtranFreqRelation=LTE_450
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=450
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-13
+cellLocalId 13
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,EUtranCellRelation=72411-381721-13
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-13
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1800
+arfcnValueEUtranDl 1800
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,EUtranFreqRelation=LTE_1800
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1800
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-21
+cellLocalId 21
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,EUtranCellRelation=72411-381721-21
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-21
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1800
+arfcnValueEUtranDl 1800
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,EUtranFreqRelation=LTE_1800
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1800
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-22
+cellLocalId 22
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,EUtranCellRelation=72411-381721-22
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-22
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1800
+arfcnValueEUtranDl 1800
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,EUtranFreqRelation=LTE_1800
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1800
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-23
+cellLocalId 23
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,EUtranCellRelation=72411-381721-23
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-23
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-51
+cellLocalId 51
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,EUtranCellRelation=72411-381721-51
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-51
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-52
+cellLocalId 52
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,EUtranCellRelation=72411-381721-52
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-52
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-53
+cellLocalId 53
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,EUtranCellRelation=72411-381721-53
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-53
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3375
+arfcnValueEUtranDl 3375
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,EUtranFreqRelation=LTE_3375
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3375
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-101
+cellLocalId 101
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,EUtranCellRelation=72411-381721-101
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-101
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3375
+arfcnValueEUtranDl 3375
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,EUtranFreqRelation=LTE_3375
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3375
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-102
+cellLocalId 102
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,EUtranCellRelation=72411-381721-102
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-102
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3375
+arfcnValueEUtranDl 3375
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,EUtranFreqRelation=LTE_3375
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3375
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-103
+cellLocalId 103
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,EUtranCellRelation=72411-381721-103
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-103
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=450
+arfcnValueEUtranDl 450
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,EUtranFreqRelation=LTE_450
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=450
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-11
+cellLocalId 11
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,EUtranCellRelation=72411-381721-11
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-11
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=450
+arfcnValueEUtranDl 450
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,EUtranFreqRelation=LTE_450
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=450
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-12
+cellLocalId 12
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,EUtranCellRelation=72411-381721-12
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-12
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=450
+arfcnValueEUtranDl 450
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,EUtranFreqRelation=LTE_450
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=450
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-13
+cellLocalId 13
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,EUtranCellRelation=72411-381721-13
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-13
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1800
+arfcnValueEUtranDl 1800
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,EUtranFreqRelation=LTE_1800
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1800
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-21
+cellLocalId 21
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,EUtranCellRelation=72411-381721-21
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-21
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1800
+arfcnValueEUtranDl 1800
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,EUtranFreqRelation=LTE_1800
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1800
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-22
+cellLocalId 22
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,EUtranCellRelation=72411-381721-22
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-22
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1800
+arfcnValueEUtranDl 1800
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,EUtranFreqRelation=LTE_1800
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1800
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-23
+cellLocalId 23
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,EUtranCellRelation=72411-381721-23
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-23
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-51
+cellLocalId 51
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,EUtranCellRelation=72411-381721-51
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-51
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-52
+cellLocalId 52
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,EUtranCellRelation=72411-381721-52
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-52
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-53
+cellLocalId 53
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,EUtranCellRelation=72411-381721-53
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-53
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3375
+arfcnValueEUtranDl 3375
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,EUtranFreqRelation=LTE_3375
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3375
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-101
+cellLocalId 101
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,EUtranCellRelation=72411-381721-101
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-101
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3375
+arfcnValueEUtranDl 3375
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,EUtranFreqRelation=LTE_3375
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3375
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-102
+cellLocalId 102
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,EUtranCellRelation=72411-381721-102
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-102
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3375
+arfcnValueEUtranDl 3375
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,EUtranFreqRelation=LTE_3375
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3375
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-103
+cellLocalId 103
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,EUtranCellRelation=72411-381721-103
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-103
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=450
+arfcnValueEUtranDl 450
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,EUtranFreqRelation=LTE_450
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=450
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-11
+cellLocalId 11
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,EUtranCellRelation=72411-381721-11
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-11
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=450
+arfcnValueEUtranDl 450
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,EUtranFreqRelation=LTE_450
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=450
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-12
+cellLocalId 12
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,EUtranCellRelation=72411-381721-12
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-12
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=450
+arfcnValueEUtranDl 450
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,EUtranFreqRelation=LTE_450
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=450
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-13
+cellLocalId 13
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,EUtranCellRelation=72411-381721-13
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-13
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1800
+arfcnValueEUtranDl 1800
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,EUtranFreqRelation=LTE_1800
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1800
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-21
+cellLocalId 21
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,EUtranCellRelation=72411-381721-21
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-21
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1800
+arfcnValueEUtranDl 1800
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,EUtranFreqRelation=LTE_1800
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1800
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-22
+cellLocalId 22
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,EUtranCellRelation=72411-381721-22
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-22
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1800
+arfcnValueEUtranDl 1800
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,EUtranFreqRelation=LTE_1800
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1800
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-23
+cellLocalId 23
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,EUtranCellRelation=72411-381721-23
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-23
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-51
+cellLocalId 51
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,EUtranCellRelation=72411-381721-51
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-51
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-52
+cellLocalId 52
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,EUtranCellRelation=72411-381721-52
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-52
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721
+eNodeBId 381721
+pLMNId mcc=724,mnc=11
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-53
+cellLocalId 53
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,EUtranCellRelation=72411-381721-53
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_11_2_381721,ExternalEUtranCell=72411-381721-53
+essEnabled false
+end
+
+l-
+gs-
+confb-
+unset $0
+l+mmso ~/RELATION_CREATION/MCH31_MA/MCH31_MA-Commands_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/Parent MO not found/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/MoCardinalityViolation/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/ERROR\: invalid-value/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/ERROR\: unknown-attribute/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/ERROR\: operation-failed/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/Processing failure/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/Transaction failure/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/\!\!\!\! Attribute/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=$0"\n"}/MOs\ attempted/{a=$2;b=$5;if(a!=b || b==0) {s=s$0"\n";print s}}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l grep -i 'MoNotFoundException' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l echo "==========================================================================="
+l echo "          !!!!! Read the Following Error logs Care fully   !!!!!           "
+l echo "==========================================================================="
+l cat ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+$message = readinput(\n\n\t\t\t /\ \n\t\t\t/||\ \n\t\t\t ||\n\t\t\t ||\n\t\t\t ||\nRELATION SCRIPT EXECUTED. KINDLY VERIFY THE ERROR LOGS ABOVE\n\n\t\tPress Any to Continue...)
+l echo "logs saved in path:" ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt
+l echo "Error logs saved in path:" ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l-
+unset all
+
+int s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/ERROR\: operation-failed/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/Processing failure/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/Transaction failure/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/\!\!\!\! Attribute/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=$0"\n"}/MOs\ attempted/{a=$2;b=$5;if(a!=b || b==0) {s=s$0"\n";print s}}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l grep -i 'MoNotFoundException' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l echo "==========================================================================="
+l echo "          !!!!! Read the Following Error logs Care fully   !!!!!           "
+l echo "==========================================================================="
+l cat ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+$message = readinput(\n\n\t\t\t /\ \n\t\t\t/||\ \n\t\t\t ||\n\t\t\t ||\n\t\t\t ||\nRELATION SCRIPT EXECUTED. KINDLY VERIFY THE ERROR LOGS ABOVE\n\n\t\tPress Any to Continue...)
+l echo "logs saved in path:" ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt
+l echo "Error logs saved in path:" ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l-
+unset all
+
+lt all
+s+
+confb+
+uv gs_gsg=0
+gs+
+l mkdir ~/RELATION_CREATION/
+l mkdir ~/RELATION_CREATION/Logs/
+l mkdir ~/RELATION_CREATION/ERR_Logs/
+l mkdir ~/RELATION_CREATION/Logs/MCH31_MA
+l mkdir ~/RELATION_CREATION/ERR_Logs/MCH31_MA
+$date = `date +%Y%m%d_%H%M%S`
+$logfiledate = $date
+l+ ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt
+
+cr GNBCUCPFunction=1,NRNetwork=1
+crn GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+arfcnValueNRDl 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,NRFreqRelation=NR_627360
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,NRCellRelation=72411-5381721-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SCH312
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SCH311,NRFreqRelation=NR_627360
+end
+
+cr GNBCUCPFunction=1,NRNetwork=1
+crn GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+arfcnValueNRDl 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,NRFreqRelation=NR_627360
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH311,NRCellRelation=72411-5381721-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SCH313
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SCH311,NRFreqRelation=NR_627360
+end
+
+cr GNBCUCPFunction=1,NRNetwork=1
+crn GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+arfcnValueNRDl 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,NRFreqRelation=NR_627360
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,NRCellRelation=72411-5381721-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SCH311
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SCH312,NRFreqRelation=NR_627360
+end
+
+cr GNBCUCPFunction=1,NRNetwork=1
+crn GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+arfcnValueNRDl 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,NRFreqRelation=NR_627360
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH312,NRCellRelation=72411-5381721-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SCH313
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SCH312,NRFreqRelation=NR_627360
+end
+
+cr GNBCUCPFunction=1,NRNetwork=1
+crn GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+arfcnValueNRDl 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,NRFreqRelation=NR_627360
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,NRCellRelation=72411-5381721-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SCH311
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SCH313,NRFreqRelation=NR_627360
+end
+
+cr GNBCUCPFunction=1,NRNetwork=1
+crn GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+arfcnValueNRDl 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,NRFreqRelation=NR_627360
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+end
+crn GNBCUCPFunction=1,NRCellCU=5SCH313,NRCellRelation=72411-5381721-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SCH312
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SCH313,NRFreqRelation=NR_627360
+end
+
+l-
+gs-
+confb-
+unset $0
+l+mmso ~/RELATION_CREATION/MCH31_MA/MCH31_MA-Commands_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/Parent MO not found/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/MoCardinalityViolation/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/ERROR\: invalid-value/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/ERROR\: unknown-attribute/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/ERROR\: operation-failed/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/Processing failure/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/Transaction failure/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=x}{s=s$0"\n"}/\!\!\!\! Attribute/{print s}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l awk '/MCH31_MA>/{s=$0"\n"}/MOs\ attempted/{a=$2;b=$5;if(a!=b || b==0) {s=s$0"\n";print s}}' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l grep -i 'MoNotFoundException' ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt >> ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l echo "==========================================================================="
+l echo "          !!!!! Read the Following Error logs Care fully   !!!!!           "
+l echo "==========================================================================="
+l cat ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+$message = readinput(\n\n\t\t\t /\ \n\t\t\t/||\ \n\t\t\t ||\n\t\t\t ||\n\t\t\t ||\nRELATION SCRIPT EXECUTED. KINDLY VERIFY THE ERROR LOGS ABOVE\n\n\t\tPress Any to Continue...)
+l echo "logs saved in path:" ~/RELATION_CREATION/Logs/MCH31_MA/MCH31_MA_Relation_Logs_$logfiledate.txt
+l echo "Error logs saved in path:" ~/RELATION_CREATION/ERR_Logs/MCH31_MA/MCH31_MA_Relation_Error_Logs_$logfiledate.txt
+l-
+unset all
+

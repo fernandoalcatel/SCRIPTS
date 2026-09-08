@@ -1,0 +1,59 @@
+lt all
+confb+
+confd+
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+
+crn ENodeBFunction=1,EUtranCellFDD=ZTBJ11,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority 4
+end
+
+crn ENodeBFunction=1,EUtranCellFDD=ZTBJ12,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority 4
+end
+
+crn ENodeBFunction=1,EUtranCellFDD=ZTBJ13,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority 4
+end
+
+crn ENodeBFunction=1,EUtranCellFDD=ZTBJ11,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZTBJ12
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZTBJ12
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellFDD=ZTBJ11,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZTBJ13
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZTBJ13
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellFDD=ZTBJ12,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZTBJ11
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZTBJ11
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellFDD=ZTBJ12,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZTBJ13
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZTBJ13
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellFDD=ZTBJ13,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZTBJ11
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZTBJ11
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellFDD=ZTBJ13,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZTBJ12
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZTBJ12
+sCellCandidate 2
+loadBalancing 2
+end

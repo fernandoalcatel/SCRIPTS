@@ -1,0 +1,41 @@
+/////// RRU ////////////////////////////////////////////////////////////////////////
+crn Equipment=1,FieldReplaceableUnit=AIR-1
+administrativeState 1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-1,Transceiver=1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-1,RiPort=DATA_1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-1,RiPort=DATA_2
+end
+////////////SEF//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn NodeSupport=1,SectorEquipmentFunction=1
+administrativeState 1
+rfBranchRef Equipment=1,FieldReplaceableUnit=AIR-1,Transceiver=1
+end
+/////////SC////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,SectorCarrier=OCRN11
+configuredMaxTxPower 50000
+noOfRxAntennas 32
+prsEnabled TRUE
+rfBranchRxRef 
+rfBranchTxRef 
+sectorFunctionRef SectorEquipmentFunction=1
+end
+///CellTDD///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,EUtranCellTDD=OCRN11
+subframeAssignment 1
+additionalPlmnList mcc=724,mnc=11,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2
+cellId 81
+channelBandwidth 20000
+earfcn 39450
+primaryPlmnReserved TRUE
+physicalLayerCellIdGroup 144
+physicalLayerSubCellId 0
+rachRootSequence 432
+sectorCarrierRef ENodeBFunction=1,SectorCarrier=OCRN11
+tac 60391
+cellBarred 0
+userLabel OCRN11
+cellDefinedPrimaryPlmnId d
+end

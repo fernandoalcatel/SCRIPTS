@@ -1,0 +1,4627 @@
+
+// ===== 4G_4G =====
+lt all
+confb+
+confd+
+rdel NodeBFunction=1,EUtraNetwork=1,EUtranFrequency=1900
+
+cr ENodeBFunction=1,EUtraNetwork=1
+crn ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+arfcnValueEUtranDl 9510
+end
+
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP21,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority 4
+end
+
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP22,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority 4
+end
+
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP23,EUtranFreqRelation=LTE_9510
+eutranFrequencyRef ENodeBFunction=1,EUtraNetwork=1,EUtranFrequency=LTE_9510
+cellReselectionPriority 4
+end
+
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP21,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZGEP22
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZGEP22
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP21,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZGEP23
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZGEP23
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP22,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZGEP21
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZGEP21
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP22,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZGEP23
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZGEP23
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP23,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZGEP21
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZGEP21
+sCellCandidate 2
+loadBalancing 2
+end
+
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP23,EUtranFreqRelation=LTE_9510,EUtranCellRelation=ZGEP22
+neighborCellRef ENodeBFunction=1,EUtranCellFDD=ZGEP22
+sCellCandidate 2
+loadBalancing 2
+end
+
+
+// ===== 4G_5G =====
+crn ENodeBFunction=1,GUtraNetwork=1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=463230-30
+arfcn 463230
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+arfcn 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=431550-15
+arfcn 431550
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035
+gNodeBId 5206035
+gNodeBIdLength 26
+gNodeBPlmnId mcc=724,mnc=23,mncLength=2
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,TermPointToGNB=72423-0000005206035
+ipAddress 0.0.0.0
+administrativeState 1
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-591
+localCellId 591
+physicalLayerCellIdGroup 120
+physicalLayerSubCellId 1
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-592
+localCellId 592
+physicalLayerCellIdGroup 123
+physicalLayerSubCellId 0
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-593
+localCellId 593
+physicalLayerCellIdGroup 125
+physicalLayerSubCellId 2
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-581
+localCellId 581
+physicalLayerCellIdGroup 120
+physicalLayerSubCellId 1
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=463230-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-582
+localCellId 582
+physicalLayerCellIdGroup 123
+physicalLayerSubCellId 0
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=463230-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-583
+localCellId 583
+physicalLayerCellIdGroup 125
+physicalLayerSubCellId 2
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=463230-30
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-511
+localCellId 511
+physicalLayerCellIdGroup 120
+physicalLayerSubCellId 1
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=431550-15
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-512
+localCellId 512
+physicalLayerCellIdGroup 123
+physicalLayerSubCellId 0
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=431550-15
+end
+crn ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-513
+localCellId 513
+physicalLayerCellIdGroup 125
+physicalLayerSubCellId 2
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=431550-15
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP21,GUtranFreqRelation=NR_463230
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=463230-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP21,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP21,GUtranFreqRelation=NR_431550
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=431550-15
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP21,GUtranFreqRelation=NR_627360,GUtranCellRelation=72423-0000005206035-591
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-591
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP21,GUtranFreqRelation=NR_627360,GUtranCellRelation=72423-0000005206035-592
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-592
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP21,GUtranFreqRelation=NR_627360,GUtranCellRelation=72423-0000005206035-593
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-593
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP21,GUtranFreqRelation=NR_463230,GUtranCellRelation=72423-0000005206035-581
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-581
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP21,GUtranFreqRelation=NR_463230,GUtranCellRelation=72423-0000005206035-582
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-582
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP21,GUtranFreqRelation=NR_463230,GUtranCellRelation=72423-0000005206035-583
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-583
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP21,GUtranFreqRelation=NR_431550,GUtranCellRelation=72423-0000005206035-511
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-511
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP21,GUtranFreqRelation=NR_431550,GUtranCellRelation=72423-0000005206035-512
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-512
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP21,GUtranFreqRelation=NR_431550,GUtranCellRelation=72423-0000005206035-513
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-513
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP22,GUtranFreqRelation=NR_463230
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=463230-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP22,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP22,GUtranFreqRelation=NR_431550
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=431550-15
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP22,GUtranFreqRelation=NR_627360,GUtranCellRelation=72423-0000005206035-591
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-591
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP22,GUtranFreqRelation=NR_627360,GUtranCellRelation=72423-0000005206035-592
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-592
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP22,GUtranFreqRelation=NR_627360,GUtranCellRelation=72423-0000005206035-593
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-593
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP22,GUtranFreqRelation=NR_463230,GUtranCellRelation=72423-0000005206035-581
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-581
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP22,GUtranFreqRelation=NR_463230,GUtranCellRelation=72423-0000005206035-582
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-582
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP22,GUtranFreqRelation=NR_463230,GUtranCellRelation=72423-0000005206035-583
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-583
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP22,GUtranFreqRelation=NR_431550,GUtranCellRelation=72423-0000005206035-511
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-511
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP22,GUtranFreqRelation=NR_431550,GUtranCellRelation=72423-0000005206035-512
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-512
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP22,GUtranFreqRelation=NR_431550,GUtranCellRelation=72423-0000005206035-513
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-513
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP23,GUtranFreqRelation=NR_463230
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=463230-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP23,GUtranFreqRelation=NR_627360
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=627360-30
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP23,GUtranFreqRelation=NR_431550
+cellReselectionPriority 6
+gUtranSyncSignalFrequencyRef ENodeBFunction=1,GUtraNetwork=1,GUtranSyncSignalFrequency=431550-15
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP23,GUtranFreqRelation=NR_627360,GUtranCellRelation=72423-0000005206035-591
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-591
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP23,GUtranFreqRelation=NR_627360,GUtranCellRelation=72423-0000005206035-592
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-592
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP23,GUtranFreqRelation=NR_627360,GUtranCellRelation=72423-0000005206035-593
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-593
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP23,GUtranFreqRelation=NR_463230,GUtranCellRelation=72423-0000005206035-581
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-581
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP23,GUtranFreqRelation=NR_463230,GUtranCellRelation=72423-0000005206035-582
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-582
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP23,GUtranFreqRelation=NR_463230,GUtranCellRelation=72423-0000005206035-583
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-583
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP23,GUtranFreqRelation=NR_431550,GUtranCellRelation=72423-0000005206035-511
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-511
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP23,GUtranFreqRelation=NR_431550,GUtranCellRelation=72423-0000005206035-512
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-512
+end
+crn ENodeBFunction=1,EUtranCellFDD=ZGEP23,GUtranFreqRelation=NR_431550,GUtranCellRelation=72423-0000005206035-513
+neighborCellRef ENodeBFunction=1,GUtraNetwork=1,ExternalGNodeBFunction=72423-5206035,ExternalGUtranCell=72423-0000005206035-513
+end
+
+// ===== 5G_4G =====
+lt all
+confb+
+confd+
+gs+
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-1
+cellLocalId 1
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,EUtranCellRelation=72423-216070-1
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-1
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-2
+cellLocalId 2
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,EUtranCellRelation=72423-216070-2
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-2
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-3
+cellLocalId 3
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,EUtranCellRelation=72423-216070-3
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-3
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-51
+cellLocalId 51
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,EUtranCellRelation=72423-216070-51
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-51
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-52
+cellLocalId 52
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,EUtranCellRelation=72423-216070-52
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-52
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-53
+cellLocalId 53
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,EUtranCellRelation=72423-216070-53
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-53
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-1
+cellLocalId 1
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,EUtranCellRelation=72423-216035-1
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-1
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-2
+cellLocalId 2
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,EUtranCellRelation=72423-216035-2
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-2
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-3
+cellLocalId 3
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,EUtranCellRelation=72423-216035-3
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-3
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+arfcnValueEUtranDl 1275
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,EUtranFreqRelation=LTE_1275
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-21
+cellLocalId 21
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,EUtranCellRelation=72423-216035-21
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-21
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+arfcnValueEUtranDl 1275
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,EUtranFreqRelation=LTE_1275
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-22
+cellLocalId 22
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,EUtranCellRelation=72423-216035-22
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-22
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+arfcnValueEUtranDl 1275
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,EUtranFreqRelation=LTE_1275
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-23
+cellLocalId 23
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,EUtranCellRelation=72423-216035-23
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-23
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035
+eNodeBId 206035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-51
+cellLocalId 51
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,EUtranCellRelation=72423-206035-51
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-51
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035
+eNodeBId 206035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-52
+cellLocalId 52
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,EUtranCellRelation=72423-206035-52
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-52
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035
+eNodeBId 206035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-53
+cellLocalId 53
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,EUtranCellRelation=72423-206035-53
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-53
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-1
+cellLocalId 1
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,EUtranCellRelation=72423-216070-1
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-1
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-2
+cellLocalId 2
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,EUtranCellRelation=72423-216070-2
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-2
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-3
+cellLocalId 3
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,EUtranCellRelation=72423-216070-3
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-3
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-51
+cellLocalId 51
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,EUtranCellRelation=72423-216070-51
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-51
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-52
+cellLocalId 52
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,EUtranCellRelation=72423-216070-52
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-52
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-53
+cellLocalId 53
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,EUtranCellRelation=72423-216070-53
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-53
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-1
+cellLocalId 1
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,EUtranCellRelation=72423-216035-1
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-1
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-2
+cellLocalId 2
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,EUtranCellRelation=72423-216035-2
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-2
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-3
+cellLocalId 3
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,EUtranCellRelation=72423-216035-3
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-3
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+arfcnValueEUtranDl 1275
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,EUtranFreqRelation=LTE_1275
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-21
+cellLocalId 21
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,EUtranCellRelation=72423-216035-21
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-21
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+arfcnValueEUtranDl 1275
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,EUtranFreqRelation=LTE_1275
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-22
+cellLocalId 22
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,EUtranCellRelation=72423-216035-22
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-22
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+arfcnValueEUtranDl 1275
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,EUtranFreqRelation=LTE_1275
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-23
+cellLocalId 23
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,EUtranCellRelation=72423-216035-23
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-23
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035
+eNodeBId 206035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-51
+cellLocalId 51
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,EUtranCellRelation=72423-206035-51
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-51
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035
+eNodeBId 206035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-52
+cellLocalId 52
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,EUtranCellRelation=72423-206035-52
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-52
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035
+eNodeBId 206035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-53
+cellLocalId 53
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,EUtranCellRelation=72423-206035-53
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-53
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-1
+cellLocalId 1
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,EUtranCellRelation=72423-216070-1
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-1
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-2
+cellLocalId 2
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,EUtranCellRelation=72423-216070-2
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-2
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-3
+cellLocalId 3
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,EUtranCellRelation=72423-216070-3
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-3
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-51
+cellLocalId 51
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,EUtranCellRelation=72423-216070-51
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-51
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-52
+cellLocalId 52
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,EUtranCellRelation=72423-216070-52
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-52
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-53
+cellLocalId 53
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,EUtranCellRelation=72423-216070-53
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-53
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-1
+cellLocalId 1
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,EUtranCellRelation=72423-216035-1
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-1
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-2
+cellLocalId 2
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,EUtranCellRelation=72423-216035-2
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-2
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-3
+cellLocalId 3
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,EUtranCellRelation=72423-216035-3
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-3
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+arfcnValueEUtranDl 1275
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,EUtranFreqRelation=LTE_1275
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-21
+cellLocalId 21
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,EUtranCellRelation=72423-216035-21
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-21
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+arfcnValueEUtranDl 1275
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,EUtranFreqRelation=LTE_1275
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-22
+cellLocalId 22
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,EUtranCellRelation=72423-216035-22
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-22
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+arfcnValueEUtranDl 1275
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,EUtranFreqRelation=LTE_1275
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-23
+cellLocalId 23
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,EUtranCellRelation=72423-216035-23
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-23
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035
+eNodeBId 206035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-51
+cellLocalId 51
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,EUtranCellRelation=72423-206035-51
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-51
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035
+eNodeBId 206035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-52
+cellLocalId 52
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,EUtranCellRelation=72423-206035-52
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-52
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035
+eNodeBId 206035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-53
+cellLocalId 53
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,EUtranCellRelation=72423-206035-53
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-53
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-1
+cellLocalId 1
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,EUtranCellRelation=72423-216070-1
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-1
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-2
+cellLocalId 2
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,EUtranCellRelation=72423-216070-2
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-2
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-3
+cellLocalId 3
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,EUtranCellRelation=72423-216070-3
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-3
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-51
+cellLocalId 51
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,EUtranCellRelation=72423-216070-51
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-51
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-52
+cellLocalId 52
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,EUtranCellRelation=72423-216070-52
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-52
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-53
+cellLocalId 53
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,EUtranCellRelation=72423-216070-53
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-53
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-1
+cellLocalId 1
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,EUtranCellRelation=72423-216035-1
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-1
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-2
+cellLocalId 2
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,EUtranCellRelation=72423-216035-2
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-2
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-3
+cellLocalId 3
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,EUtranCellRelation=72423-216035-3
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-3
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+arfcnValueEUtranDl 1275
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,EUtranFreqRelation=LTE_1275
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-21
+cellLocalId 21
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,EUtranCellRelation=72423-216035-21
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-21
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+arfcnValueEUtranDl 1275
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,EUtranFreqRelation=LTE_1275
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-22
+cellLocalId 22
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,EUtranCellRelation=72423-216035-22
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-22
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+arfcnValueEUtranDl 1275
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,EUtranFreqRelation=LTE_1275
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-23
+cellLocalId 23
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,EUtranCellRelation=72423-216035-23
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-23
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035
+eNodeBId 206035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-51
+cellLocalId 51
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,EUtranCellRelation=72423-206035-51
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-51
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035
+eNodeBId 206035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-52
+cellLocalId 52
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,EUtranCellRelation=72423-206035-52
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-52
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035
+eNodeBId 206035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-53
+cellLocalId 53
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,EUtranCellRelation=72423-206035-53
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-53
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-1
+cellLocalId 1
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,EUtranCellRelation=72423-216070-1
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-1
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-2
+cellLocalId 2
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,EUtranCellRelation=72423-216070-2
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-2
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-3
+cellLocalId 3
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,EUtranCellRelation=72423-216070-3
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-3
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-51
+cellLocalId 51
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,EUtranCellRelation=72423-216070-51
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-51
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-52
+cellLocalId 52
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,EUtranCellRelation=72423-216070-52
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-52
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-53
+cellLocalId 53
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,EUtranCellRelation=72423-216070-53
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-53
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-1
+cellLocalId 1
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,EUtranCellRelation=72423-216035-1
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-1
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-2
+cellLocalId 2
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,EUtranCellRelation=72423-216035-2
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-2
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-3
+cellLocalId 3
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,EUtranCellRelation=72423-216035-3
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-3
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+arfcnValueEUtranDl 1275
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,EUtranFreqRelation=LTE_1275
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-21
+cellLocalId 21
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,EUtranCellRelation=72423-216035-21
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-21
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+arfcnValueEUtranDl 1275
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,EUtranFreqRelation=LTE_1275
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-22
+cellLocalId 22
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,EUtranCellRelation=72423-216035-22
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-22
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+arfcnValueEUtranDl 1275
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,EUtranFreqRelation=LTE_1275
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-23
+cellLocalId 23
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,EUtranCellRelation=72423-216035-23
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-23
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035
+eNodeBId 206035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-51
+cellLocalId 51
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,EUtranCellRelation=72423-206035-51
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-51
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035
+eNodeBId 206035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-52
+cellLocalId 52
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,EUtranCellRelation=72423-206035-52
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-52
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035
+eNodeBId 206035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-53
+cellLocalId 53
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,EUtranCellRelation=72423-206035-53
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-53
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-1
+cellLocalId 1
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,EUtranCellRelation=72423-216070-1
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-1
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-2
+cellLocalId 2
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,EUtranCellRelation=72423-216070-2
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-2
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-3
+cellLocalId 3
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,EUtranCellRelation=72423-216070-3
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-3
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-51
+cellLocalId 51
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,EUtranCellRelation=72423-216070-51
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-51
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-52
+cellLocalId 52
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,EUtranCellRelation=72423-216070-52
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-52
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-53
+cellLocalId 53
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,EUtranCellRelation=72423-216070-53
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-53
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-1
+cellLocalId 1
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,EUtranCellRelation=72423-216035-1
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-1
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-2
+cellLocalId 2
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,EUtranCellRelation=72423-216035-2
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-2
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-3
+cellLocalId 3
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,EUtranCellRelation=72423-216035-3
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-3
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+arfcnValueEUtranDl 1275
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,EUtranFreqRelation=LTE_1275
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-21
+cellLocalId 21
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,EUtranCellRelation=72423-216035-21
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-21
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+arfcnValueEUtranDl 1275
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,EUtranFreqRelation=LTE_1275
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-22
+cellLocalId 22
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,EUtranCellRelation=72423-216035-22
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-22
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+arfcnValueEUtranDl 1275
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,EUtranFreqRelation=LTE_1275
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-23
+cellLocalId 23
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,EUtranCellRelation=72423-216035-23
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-23
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035
+eNodeBId 206035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-51
+cellLocalId 51
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,EUtranCellRelation=72423-206035-51
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-51
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035
+eNodeBId 206035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-52
+cellLocalId 52
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,EUtranCellRelation=72423-206035-52
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-52
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035
+eNodeBId 206035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-53
+cellLocalId 53
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,EUtranCellRelation=72423-206035-53
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-53
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-1
+cellLocalId 1
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,EUtranCellRelation=72423-216070-1
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-1
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-2
+cellLocalId 2
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,EUtranCellRelation=72423-216070-2
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-2
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-3
+cellLocalId 3
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,EUtranCellRelation=72423-216070-3
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-3
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-51
+cellLocalId 51
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,EUtranCellRelation=72423-216070-51
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-51
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-52
+cellLocalId 52
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,EUtranCellRelation=72423-216070-52
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-52
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-53
+cellLocalId 53
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,EUtranCellRelation=72423-216070-53
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-53
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-1
+cellLocalId 1
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,EUtranCellRelation=72423-216035-1
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-1
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-2
+cellLocalId 2
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,EUtranCellRelation=72423-216035-2
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-2
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-3
+cellLocalId 3
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,EUtranCellRelation=72423-216035-3
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-3
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+arfcnValueEUtranDl 1275
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,EUtranFreqRelation=LTE_1275
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-21
+cellLocalId 21
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,EUtranCellRelation=72423-216035-21
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-21
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+arfcnValueEUtranDl 1275
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,EUtranFreqRelation=LTE_1275
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-22
+cellLocalId 22
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,EUtranCellRelation=72423-216035-22
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-22
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+arfcnValueEUtranDl 1275
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,EUtranFreqRelation=LTE_1275
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-23
+cellLocalId 23
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,EUtranCellRelation=72423-216035-23
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-23
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035
+eNodeBId 206035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-51
+cellLocalId 51
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,EUtranCellRelation=72423-206035-51
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-51
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035
+eNodeBId 206035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-52
+cellLocalId 52
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,EUtranCellRelation=72423-206035-52
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-52
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035
+eNodeBId 206035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-53
+cellLocalId 53
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,EUtranCellRelation=72423-206035-53
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-53
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-1
+cellLocalId 1
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,EUtranCellRelation=72423-216070-1
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-1
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-2
+cellLocalId 2
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,EUtranCellRelation=72423-216070-2
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-2
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-3
+cellLocalId 3
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,EUtranCellRelation=72423-216070-3
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-3
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-51
+cellLocalId 51
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,EUtranCellRelation=72423-216070-51
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-51
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-52
+cellLocalId 52
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,EUtranCellRelation=72423-216070-52
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-52
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-53
+cellLocalId 53
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,EUtranCellRelation=72423-216070-53
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-53
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-1
+cellLocalId 1
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,EUtranCellRelation=72423-216035-1
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-1
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-2
+cellLocalId 2
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,EUtranCellRelation=72423-216035-2
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-2
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-3
+cellLocalId 3
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,EUtranCellRelation=72423-216035-3
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-3
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+arfcnValueEUtranDl 1275
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,EUtranFreqRelation=LTE_1275
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-21
+cellLocalId 21
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,EUtranCellRelation=72423-216035-21
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-21
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+arfcnValueEUtranDl 1275
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,EUtranFreqRelation=LTE_1275
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-22
+cellLocalId 22
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,EUtranCellRelation=72423-216035-22
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-22
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+arfcnValueEUtranDl 1275
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,EUtranFreqRelation=LTE_1275
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-23
+cellLocalId 23
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,EUtranCellRelation=72423-216035-23
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-23
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035
+eNodeBId 206035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-51
+cellLocalId 51
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,EUtranCellRelation=72423-206035-51
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-51
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035
+eNodeBId 206035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-52
+cellLocalId 52
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,EUtranCellRelation=72423-206035-52
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-52
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035
+eNodeBId 206035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-53
+cellLocalId 53
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,EUtranCellRelation=72423-206035-53
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-53
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-1
+cellLocalId 1
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,EUtranCellRelation=72423-216070-1
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-1
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-2
+cellLocalId 2
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,EUtranCellRelation=72423-216070-2
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-2
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-3
+cellLocalId 3
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,EUtranCellRelation=72423-216070-3
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-3
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-51
+cellLocalId 51
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,EUtranCellRelation=72423-216070-51
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-51
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-52
+cellLocalId 52
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,EUtranCellRelation=72423-216070-52
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-52
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070
+eNodeBId 216070
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-53
+cellLocalId 53
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,EUtranCellRelation=72423-216070-53
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216070,ExternalEUtranCell=72423-216070-53
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-1
+cellLocalId 1
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,EUtranCellRelation=72423-216035-1
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-1
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-2
+cellLocalId 2
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,EUtranCellRelation=72423-216035-2
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-2
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+arfcnValueEUtranDl 3350
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,EUtranFreqRelation=LTE_3350
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=3350
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-3
+cellLocalId 3
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,EUtranCellRelation=72423-216035-3
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-3
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+arfcnValueEUtranDl 1275
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,EUtranFreqRelation=LTE_1275
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-21
+cellLocalId 21
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,EUtranCellRelation=72423-216035-21
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-21
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+arfcnValueEUtranDl 1275
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,EUtranFreqRelation=LTE_1275
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-22
+cellLocalId 22
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,EUtranCellRelation=72423-216035-22
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-22
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+arfcnValueEUtranDl 1275
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,EUtranFreqRelation=LTE_1275
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=1275
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035
+eNodeBId 216035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-23
+cellLocalId 23
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,EUtranCellRelation=72423-216035-23
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_216035,ExternalEUtranCell=72423-216035-23
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035
+eNodeBId 206035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-51
+cellLocalId 51
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,EUtranCellRelation=72423-206035-51
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-51
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035
+eNodeBId 206035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-52
+cellLocalId 52
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,EUtranCellRelation=72423-206035-52
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-52
+essEnabled false
+end
+
+crn GNBCUCPFunction=1,EUtraNetwork=1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+arfcnValueEUtranDl 9510
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,EUtranFreqRelation=LTE_9510
+eUtranFrequencyRef GNBCUCPFunction=1,EUtraNetwork=1,EUtranFrequency=9510
+cellReselectionPriority 4
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035
+eNodeBId 206035
+pLMNId mcc=724,mnc=23
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,TermPointToENodeB=auto1
+administrativeState 1
+end
+crn GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-53
+cellLocalId 53
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,EUtranCellRelation=72423-206035-53
+neighborCellRef GNBCUCPFunction=1,EUtraNetwork=1,ExternalENodeBFunction=auto724_23_2_206035,ExternalEUtranCell=72423-206035-53
+essEnabled false
+end
+
+
+
+// ===== 5G_5G =====
+lt all
+confb+
+confd+
+gs+
+
+cr GNBCUCPFunction=1,NRNetwork=1
+crn GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+arfcnValueNRDl 627360
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+cr GNBCUCPFunction=1,NRNetwork=1
+crn GNBCUCPFunction=1,NRNetwork=1,NRFrequency=463230-30
+arfcnValueNRDl 463230
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 30
+end
+cr GNBCUCPFunction=1,NRNetwork=1
+crn GNBCUCPFunction=1,NRNetwork=1,NRFrequency=431550-15
+arfcnValueNRDl 431550
+smtcDuration 1
+smtcOffset 0
+smtcPeriodicity 20
+smtcScs 15
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,NRFreqRelation=NR_627360
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,NRCellRelation=72423-5206035-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP21,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,NRCellRelation=72423-5206035-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP21,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,NRCellRelation=72423-5206035-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP21,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,NRCellRelation=72423-5206035-581
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP21,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,NRCellRelation=72423-5206035-582
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP21,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,NRCellRelation=72423-5206035-583
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP21,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,NRCellRelation=72423-5206035-511
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP21,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,NRCellRelation=72423-5206035-512
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP21,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,NRCellRelation=72423-5206035-513
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP21,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,NRFreqRelation=NR_463230
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=463230-30
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,NRCellRelation=72423-5206035-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP21,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,NRCellRelation=72423-5206035-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP21,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,NRCellRelation=72423-5206035-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP21,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,NRCellRelation=72423-5206035-581
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP21,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,NRCellRelation=72423-5206035-582
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP21,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,NRCellRelation=72423-5206035-583
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP21,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,NRCellRelation=72423-5206035-511
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP21,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,NRCellRelation=72423-5206035-512
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP21,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,NRCellRelation=72423-5206035-513
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP21,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,NRFreqRelation=NR_431550
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=431550-15
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,NRCellRelation=72423-5206035-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP21,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,NRCellRelation=72423-5206035-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP21,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,NRCellRelation=72423-5206035-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP21,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,NRCellRelation=72423-5206035-581
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP21,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,NRCellRelation=72423-5206035-582
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP21,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,NRCellRelation=72423-5206035-583
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP21,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,NRCellRelation=72423-5206035-511
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP21,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,NRCellRelation=72423-5206035-512
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP21,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP21,NRCellRelation=72423-5206035-513
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP21,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,NRFreqRelation=NR_627360
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,NRCellRelation=72423-5206035-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP22,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,NRCellRelation=72423-5206035-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP22,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,NRCellRelation=72423-5206035-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP22,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,NRCellRelation=72423-5206035-581
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP22,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,NRCellRelation=72423-5206035-582
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP22,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,NRCellRelation=72423-5206035-583
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP22,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,NRCellRelation=72423-5206035-511
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP22,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,NRCellRelation=72423-5206035-512
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP22,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,NRCellRelation=72423-5206035-513
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP22,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,NRFreqRelation=NR_463230
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=463230-30
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,NRCellRelation=72423-5206035-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP22,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,NRCellRelation=72423-5206035-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP22,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,NRCellRelation=72423-5206035-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP22,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,NRCellRelation=72423-5206035-581
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP22,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,NRCellRelation=72423-5206035-582
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP22,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,NRCellRelation=72423-5206035-583
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP22,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,NRCellRelation=72423-5206035-511
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP22,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,NRCellRelation=72423-5206035-512
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP22,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,NRCellRelation=72423-5206035-513
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP22,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,NRFreqRelation=NR_431550
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=431550-15
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,NRCellRelation=72423-5206035-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP22,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,NRCellRelation=72423-5206035-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP22,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,NRCellRelation=72423-5206035-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP22,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,NRCellRelation=72423-5206035-581
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP22,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,NRCellRelation=72423-5206035-582
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP22,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,NRCellRelation=72423-5206035-583
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP22,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,NRCellRelation=72423-5206035-511
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP22,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,NRCellRelation=72423-5206035-512
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP22,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP22,NRCellRelation=72423-5206035-513
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP22,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,NRFreqRelation=NR_627360
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,NRCellRelation=72423-5206035-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP23,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,NRCellRelation=72423-5206035-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP23,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,NRCellRelation=72423-5206035-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP23,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,NRCellRelation=72423-5206035-581
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP23,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,NRCellRelation=72423-5206035-582
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP23,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,NRCellRelation=72423-5206035-583
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP23,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,NRCellRelation=72423-5206035-511
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP23,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,NRCellRelation=72423-5206035-512
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP23,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,NRCellRelation=72423-5206035-513
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP23,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,NRFreqRelation=NR_463230
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=463230-30
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,NRCellRelation=72423-5206035-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP23,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,NRCellRelation=72423-5206035-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP23,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,NRCellRelation=72423-5206035-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP23,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,NRCellRelation=72423-5206035-581
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP23,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,NRCellRelation=72423-5206035-582
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP23,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,NRCellRelation=72423-5206035-583
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP23,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,NRCellRelation=72423-5206035-511
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP23,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,NRCellRelation=72423-5206035-512
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP23,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,NRCellRelation=72423-5206035-513
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP23,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,NRFreqRelation=NR_431550
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=431550-15
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,NRCellRelation=72423-5206035-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP23,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,NRCellRelation=72423-5206035-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP23,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,NRCellRelation=72423-5206035-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP23,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,NRCellRelation=72423-5206035-581
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP23,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,NRCellRelation=72423-5206035-582
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP23,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,NRCellRelation=72423-5206035-583
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP23,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,NRCellRelation=72423-5206035-511
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP23,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,NRCellRelation=72423-5206035-512
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP23,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5SGEP23,NRCellRelation=72423-5206035-513
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5SGEP23,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,NRFreqRelation=NR_627360
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,NRCellRelation=72423-5206035-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP21,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,NRCellRelation=72423-5206035-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP21,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,NRCellRelation=72423-5206035-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP21,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,NRCellRelation=72423-5206035-581
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP21,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,NRCellRelation=72423-5206035-582
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP21,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,NRCellRelation=72423-5206035-583
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP21,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,NRCellRelation=72423-5206035-511
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP21,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,NRCellRelation=72423-5206035-512
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP21,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,NRCellRelation=72423-5206035-513
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP21,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,NRFreqRelation=NR_463230
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=463230-30
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,NRCellRelation=72423-5206035-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP21,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,NRCellRelation=72423-5206035-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP21,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,NRCellRelation=72423-5206035-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP21,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,NRCellRelation=72423-5206035-581
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP21,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,NRCellRelation=72423-5206035-582
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP21,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,NRCellRelation=72423-5206035-583
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP21,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,NRCellRelation=72423-5206035-511
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP21,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,NRCellRelation=72423-5206035-512
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP21,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,NRCellRelation=72423-5206035-513
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP21,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,NRFreqRelation=NR_431550
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=431550-15
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,NRCellRelation=72423-5206035-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP21,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,NRCellRelation=72423-5206035-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP21,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,NRCellRelation=72423-5206035-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP21,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,NRCellRelation=72423-5206035-581
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP21,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,NRCellRelation=72423-5206035-582
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP21,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,NRCellRelation=72423-5206035-583
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP21,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,NRCellRelation=72423-5206035-511
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP21,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,NRCellRelation=72423-5206035-512
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP21,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP21,NRCellRelation=72423-5206035-513
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP21,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,NRFreqRelation=NR_627360
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,NRCellRelation=72423-5206035-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP22,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,NRCellRelation=72423-5206035-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP22,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,NRCellRelation=72423-5206035-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP22,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,NRCellRelation=72423-5206035-581
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP22,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,NRCellRelation=72423-5206035-582
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP22,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,NRCellRelation=72423-5206035-583
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP22,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,NRCellRelation=72423-5206035-511
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP22,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,NRCellRelation=72423-5206035-512
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP22,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,NRCellRelation=72423-5206035-513
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP22,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,NRFreqRelation=NR_463230
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=463230-30
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,NRCellRelation=72423-5206035-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP22,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,NRCellRelation=72423-5206035-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP22,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,NRCellRelation=72423-5206035-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP22,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,NRCellRelation=72423-5206035-581
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP22,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,NRCellRelation=72423-5206035-582
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP22,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,NRCellRelation=72423-5206035-583
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP22,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,NRCellRelation=72423-5206035-511
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP22,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,NRCellRelation=72423-5206035-512
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP22,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,NRCellRelation=72423-5206035-513
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP22,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,NRFreqRelation=NR_431550
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=431550-15
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,NRCellRelation=72423-5206035-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP22,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,NRCellRelation=72423-5206035-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP22,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,NRCellRelation=72423-5206035-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP22,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,NRCellRelation=72423-5206035-581
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP22,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,NRCellRelation=72423-5206035-582
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP22,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,NRCellRelation=72423-5206035-583
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP22,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,NRCellRelation=72423-5206035-511
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP22,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,NRCellRelation=72423-5206035-512
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP22,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP22,NRCellRelation=72423-5206035-513
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP22,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,NRFreqRelation=NR_627360
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,NRCellRelation=72423-5206035-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP23,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,NRCellRelation=72423-5206035-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP23,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,NRCellRelation=72423-5206035-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP23,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,NRCellRelation=72423-5206035-581
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP23,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,NRCellRelation=72423-5206035-582
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP23,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,NRCellRelation=72423-5206035-583
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP23,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,NRCellRelation=72423-5206035-511
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP23,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,NRCellRelation=72423-5206035-512
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP23,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,NRCellRelation=72423-5206035-513
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP23,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,NRFreqRelation=NR_463230
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=463230-30
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,NRCellRelation=72423-5206035-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP23,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,NRCellRelation=72423-5206035-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP23,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,NRCellRelation=72423-5206035-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP23,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,NRCellRelation=72423-5206035-581
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP23,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,NRCellRelation=72423-5206035-582
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP23,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,NRCellRelation=72423-5206035-583
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP23,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,NRCellRelation=72423-5206035-511
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP23,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,NRCellRelation=72423-5206035-512
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP23,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,NRCellRelation=72423-5206035-513
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP23,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,NRFreqRelation=NR_431550
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=431550-15
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,NRCellRelation=72423-5206035-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP23,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,NRCellRelation=72423-5206035-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP23,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,NRCellRelation=72423-5206035-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP23,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,NRCellRelation=72423-5206035-581
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP23,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,NRCellRelation=72423-5206035-582
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP23,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,NRCellRelation=72423-5206035-583
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP23,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,NRCellRelation=72423-5206035-511
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP23,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,NRCellRelation=72423-5206035-512
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP23,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5OGEP23,NRCellRelation=72423-5206035-513
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5OGEP23,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,NRFreqRelation=NR_627360
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,NRCellRelation=72423-5206035-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP21,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,NRCellRelation=72423-5206035-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP21,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,NRCellRelation=72423-5206035-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP21,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,NRCellRelation=72423-5206035-581
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP21,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,NRCellRelation=72423-5206035-582
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP21,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,NRCellRelation=72423-5206035-583
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP21,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,NRCellRelation=72423-5206035-511
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP21,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,NRCellRelation=72423-5206035-512
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP21,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,NRCellRelation=72423-5206035-513
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP21,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,NRFreqRelation=NR_463230
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=463230-30
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,NRCellRelation=72423-5206035-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP21,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,NRCellRelation=72423-5206035-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP21,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,NRCellRelation=72423-5206035-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP21,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,NRCellRelation=72423-5206035-581
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP21,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,NRCellRelation=72423-5206035-582
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP21,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,NRCellRelation=72423-5206035-583
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP21,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,NRCellRelation=72423-5206035-511
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP21,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,NRCellRelation=72423-5206035-512
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP21,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,NRCellRelation=72423-5206035-513
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP21,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,NRFreqRelation=NR_431550
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=431550-15
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,NRCellRelation=72423-5206035-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP21,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,NRCellRelation=72423-5206035-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP21,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,NRCellRelation=72423-5206035-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP21,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,NRCellRelation=72423-5206035-581
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP21,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,NRCellRelation=72423-5206035-582
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP21,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,NRCellRelation=72423-5206035-583
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP21,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,NRCellRelation=72423-5206035-511
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP21,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,NRCellRelation=72423-5206035-512
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP21,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP21,NRCellRelation=72423-5206035-513
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP21,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,NRFreqRelation=NR_627360
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,NRCellRelation=72423-5206035-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP22,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,NRCellRelation=72423-5206035-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP22,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,NRCellRelation=72423-5206035-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP22,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,NRCellRelation=72423-5206035-581
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP22,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,NRCellRelation=72423-5206035-582
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP22,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,NRCellRelation=72423-5206035-583
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP22,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,NRCellRelation=72423-5206035-511
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP22,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,NRCellRelation=72423-5206035-512
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP22,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,NRCellRelation=72423-5206035-513
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP22,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,NRFreqRelation=NR_463230
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=463230-30
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,NRCellRelation=72423-5206035-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP22,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,NRCellRelation=72423-5206035-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP22,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,NRCellRelation=72423-5206035-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP22,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,NRCellRelation=72423-5206035-581
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP22,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,NRCellRelation=72423-5206035-582
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP22,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,NRCellRelation=72423-5206035-583
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP22,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,NRCellRelation=72423-5206035-511
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP22,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,NRCellRelation=72423-5206035-512
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP22,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,NRCellRelation=72423-5206035-513
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP22,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,NRFreqRelation=NR_431550
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=431550-15
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,NRCellRelation=72423-5206035-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP22,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,NRCellRelation=72423-5206035-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP22,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,NRCellRelation=72423-5206035-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP22,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,NRCellRelation=72423-5206035-581
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP22,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,NRCellRelation=72423-5206035-582
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP22,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,NRCellRelation=72423-5206035-583
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP22,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,NRCellRelation=72423-5206035-511
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP22,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,NRCellRelation=72423-5206035-512
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP22,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP22,NRCellRelation=72423-5206035-513
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP22,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,NRFreqRelation=NR_627360
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=627360-30
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,NRCellRelation=72423-5206035-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP23,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,NRCellRelation=72423-5206035-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP23,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,NRCellRelation=72423-5206035-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP23,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,NRCellRelation=72423-5206035-581
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP23,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,NRCellRelation=72423-5206035-582
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP23,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,NRCellRelation=72423-5206035-583
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP23,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,NRCellRelation=72423-5206035-511
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP23,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,NRCellRelation=72423-5206035-512
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP23,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,NRCellRelation=72423-5206035-513
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP23,NRFreqRelation=NR_627360
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,NRFreqRelation=NR_463230
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=463230-30
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,NRCellRelation=72423-5206035-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP23,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,NRCellRelation=72423-5206035-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP23,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,NRCellRelation=72423-5206035-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP23,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,NRCellRelation=72423-5206035-581
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP23,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,NRCellRelation=72423-5206035-582
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP23,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,NRCellRelation=72423-5206035-583
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP23,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,NRCellRelation=72423-5206035-511
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP23,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,NRCellRelation=72423-5206035-512
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP23,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,NRCellRelation=72423-5206035-513
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP23,NRFreqRelation=NR_463230
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,NRFreqRelation=NR_431550
+cellReselectionPriority 7
+nRFrequencyRef GNBCUCPFunction=1,NRNetwork=1,NRFrequency=431550-15
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,NRCellRelation=72423-5206035-591
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP23,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,NRCellRelation=72423-5206035-592
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP23,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,NRCellRelation=72423-5206035-593
+nRCellRef GNBCUCPFunction=1,NRCellCU=5SGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP23,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,NRCellRelation=72423-5206035-581
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP23,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,NRCellRelation=72423-5206035-582
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP23,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,NRCellRelation=72423-5206035-583
+nRCellRef GNBCUCPFunction=1,NRCellCU=5OGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP23,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,NRCellRelation=72423-5206035-511
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP21
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP23,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,NRCellRelation=72423-5206035-512
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP22
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP23,NRFreqRelation=NR_431550
+end
+crn GNBCUCPFunction=1,NRCellCU=5UGEP23,NRCellRelation=72423-5206035-513
+nRCellRef GNBCUCPFunction=1,NRCellCU=5UGEP23
+nRFreqRelationRef GNBCUCPFunction=1,NRCellCU=5UGEP23,NRFreqRelation=NR_431550
+end
