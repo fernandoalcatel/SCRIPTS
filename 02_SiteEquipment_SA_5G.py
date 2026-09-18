@@ -1,3 +1,4 @@
+from validacao_erbs import filtrar_erbs_validas
 import pandas as pd
 import os
 import re
@@ -18,6 +19,7 @@ def find_col(df, keyword):
 
 # === LER PLANILHA (ABA 4G) ===
 df = pd.read_excel(excel_rfp, sheet_name="5G")
+df = filtrar_erbs_validas(df)
 
 # === MAPEAR COLUNAS ===
 col_sigla = find_col(df, "SIGLA_ERB_UF")

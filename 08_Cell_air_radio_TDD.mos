@@ -17,6 +17,7 @@ end
 crn ENodeBFunction=1,SectorCarrier=OCRN11
 configuredMaxTxPower 50000
 noOfRxAntennas 32
+noOfTxAntennas 32
 prsEnabled TRUE
 rfBranchRxRef 
 rfBranchTxRef 

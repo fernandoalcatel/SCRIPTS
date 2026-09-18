@@ -1,3 +1,4 @@
+from validacao_erbs import filtrar_erbs_validas
 import pandas as pd
 import os
 
@@ -11,6 +12,7 @@ with open(xml_template, "r", encoding="utf-8") as f:
 
 # === LER PLANILHA (ABA 4G) ===
 df = pd.read_excel(excel_rfp, sheet_name="4G")
+df = filtrar_erbs_validas(df)
 
 # === ENCONTRAR COLUNA SIGLA ===
 col_sigla = None

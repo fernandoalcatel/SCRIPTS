@@ -1,3 +1,4 @@
+from validacao_erbs import filtrar_erbs_validas
 import os
 import re
 
@@ -33,7 +34,7 @@ def validar_colunas(df, colunas, nome_arquivo):
 
 def map_controladora(modelo):
     modelo = str(modelo)
-    if "6655" in modelo:
+    if "6655" in modelo or "6672" in modelo:
         return "TN_IDL_C"
     elif "6647" in modelo or "6651" in modelo:
         return "TN_IDL_B"
@@ -86,6 +87,7 @@ aba_rfp = encontrar_aba(RFP_FILE, "5G")
 aba_ip = encontrar_aba(IP_FILE, "")
 
 df_rfp = pd.read_excel(RFP_FILE, sheet_name=aba_rfp)
+df_rfp = filtrar_erbs_validas(df_rfp)
 df_ip = pd.read_excel(IP_FILE, sheet_name=aba_ip)
 
 print(f"✔ Aba RFP: {aba_rfp}")

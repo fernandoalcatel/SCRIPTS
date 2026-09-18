@@ -1,3 +1,4 @@
+from validacao_erbs import filtrar_erbs_validas
 import os
 import shutil
 import subprocess
@@ -13,6 +14,7 @@ RFP_FILE = os.path.join(BASE_DIR, "RFP_MASTER.xlsx")
 def rfp_tem_dados(sheet_name, required_columns):
     try:
         df = pd.read_excel(RFP_FILE, sheet_name=sheet_name)
+        df = filtrar_erbs_validas(df)
     except ValueError:
         return False
 

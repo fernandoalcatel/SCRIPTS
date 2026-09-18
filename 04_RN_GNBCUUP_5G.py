@@ -1,3 +1,4 @@
+from valores_inteiros import inteiro_texto
 from openpyxl import load_workbook
 import os
 
@@ -45,8 +46,10 @@ for i, row in enumerate(ws.iter_rows(min_row=2), start=2):
 
     try:
         sigla = str(row[idx_sigla].value).strip()
-        gnb   = str(row[idx_gnb].value).strip()
-        mnc   = str(row[idx_mnc].value).strip()
+        if sigla.lower() in ("", "nan", "nat", "none", "<na>"):
+            continue
+        gnb   = inteiro_texto(row[idx_gnb].value, "gNBId")
+        mnc   = inteiro_texto(row[idx_mnc].value, "MNC")
 
         # Validação
         if not sigla or sigla.lower() == "nan":

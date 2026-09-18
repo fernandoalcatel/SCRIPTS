@@ -1,3 +1,5 @@
+from validacao_erbs import filtrar_erbs_validas
+from valores_inteiros import inteiro_texto
 import pandas as pd
 import os
 
@@ -12,6 +14,7 @@ template_path = "08_RILINK_TDD.mos"
 # LEITURA
 # =========================
 df = pd.read_excel(excel_path, sheet_name=sheet_name)
+df = filtrar_erbs_validas(df)
 
 # 🔥 remove duplicidade de RILINK
 df = df.drop_duplicates(subset=["[P]SIGLA_ERB_UF", "[RRU_POSITION]", "[RIPORT]"])
@@ -47,7 +50,7 @@ for sigla, grupo in df.groupby("[P]SIGLA_ERB_UF"):
         # =========================
         for _, row in grupo.iterrows():
 
-            rru = str(row["[RRU_POSITION]"]).strip()
+            rru = inteiro_texto(row["[RRU_POSITION]"], "RRU_POSITION")
             riport = str(row["[RIPORT]"]).strip()
 
             chave = (rru, riport)

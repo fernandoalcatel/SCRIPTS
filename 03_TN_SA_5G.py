@@ -1,3 +1,4 @@
+from validacao_erbs import filtrar_erbs_validas
 import pandas as pd
 import os
 
@@ -20,6 +21,7 @@ def carregar_template(path):
 
 def carregar_excel(path, sheet):
     df = pd.read_excel(path, sheet_name=sheet)
+    df = filtrar_erbs_validas(df)
 
     # 🔥 remover duplicados por ERB
     df = df.drop_duplicates(subset=["[P]SIGLA_ERB_UF"])

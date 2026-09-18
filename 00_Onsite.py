@@ -1,3 +1,4 @@
+from validacao_erbs import filtrar_erbs_validas
 import pandas as pd
 import os
 
@@ -22,6 +23,7 @@ siglas = set()
 # === LER PLANILHA ===
 for aba in abas:
     df = pd.read_excel(arquivo_excel, sheet_name=aba)
+    df = filtrar_erbs_validas(df)
 
     col_sigla = find_col(df, "SIGLA")
 

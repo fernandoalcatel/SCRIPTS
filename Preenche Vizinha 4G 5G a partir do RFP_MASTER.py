@@ -1,3 +1,4 @@
+from validacao_erbs import filtrar_erbs_validas
 import pandas as pd
 from openpyxl import load_workbook
 import sys
@@ -33,8 +34,10 @@ def normalizar_label(valor):
 print("Lendo arquivo RFP_MASTER...")
 
 df_4g = pd.read_excel(rfp_path, sheet_name='4G')
+df_4g = filtrar_erbs_validas(df_4g)
 try:
     df_5g = pd.read_excel(rfp_path, sheet_name='5G')
+    df_5g = filtrar_erbs_validas(df_5g)
 except ValueError:
     df_5g = pd.DataFrame()
 

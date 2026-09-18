@@ -1,3 +1,5 @@
+from validacao_erbs import filtrar_erbs_validas
+from valores_inteiros import inteiro_texto
 import pandas as pd
 import os
 
@@ -7,6 +9,7 @@ template_path = "08_RILINK_5G.mos"
 
 # ===== LOAD =====
 df = pd.read_excel(excel_path, sheet_name="5G")
+df = filtrar_erbs_validas(df)
 
 with open(template_path, "r", encoding="utf-8") as f:
     conteudo = f.read()
@@ -14,7 +17,7 @@ with open(template_path, "r", encoding="utf-8") as f:
 # ===== PEGAR RRU ÚNICAS =====
 df_unique = df.drop_duplicates(subset=["RRU"])
 
-rrus = df_unique["RRU"].astype(str).tolist()
+rrus = df_unique["RRU"].map(lambda valor: inteiro_texto(valor, "RRU")).tolist()
 riports = df_unique["[RIPORT]"].astype(str).tolist()
 
 # ===== VALORES DO TEMPLATE =====

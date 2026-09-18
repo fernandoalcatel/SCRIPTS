@@ -1,3 +1,4 @@
+from validacao_erbs import filtrar_erbs_validas
 import pandas as pd
 import os
 import re
@@ -7,6 +8,7 @@ template_file = "08_Nbiot_Cell_create_script.xml"
 
 # Ler Excel
 df = pd.read_excel(excel_file, sheet_name="IOT")
+df = filtrar_erbs_validas(df)
 
 # Ler template original (SEM ALTERAR)
 with open(template_file, "r", encoding="utf-8") as f:

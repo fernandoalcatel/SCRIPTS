@@ -1,3 +1,5 @@
+from validacao_erbs import filtrar_erbs_validas
+from valores_inteiros import inteiro_texto
 import pandas as pd
 import os
 
@@ -14,6 +16,7 @@ template_path = "04_RN_GNBCUCP_5G.xml"
 # ==============================
 
 df = pd.read_excel(excel_path, sheet_name=sheet_name)
+df = filtrar_erbs_validas(df)
 
 # 🔥 REMOVE DUPLICADOS AQUI
 df = df.drop_duplicates(subset=["[P]SIGLA_ERB_UF"])
@@ -34,8 +37,10 @@ for index, row in df.iterrows():
 
     try:
         sigla = str(row["[P]SIGLA_ERB_UF"]).strip()
-        gnbid = str(row["[P]GNODEB_ID"]).strip()
-        mnc = str(row["[P]MNC"]).strip()
+        if sigla.lower() in ("", "nan", "nat", "none", "<na>"):
+            continue
+        gnbid = inteiro_texto(row["[P]GNODEB_ID"], "gNBId")
+        mnc = inteiro_texto(row["[P]MNC"], "MNC")
 
         if not sigla or sigla.lower() == "nan":
             continue

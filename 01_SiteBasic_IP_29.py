@@ -1,3 +1,4 @@
+from validacao_erbs import filtrar_erbs_validas
 import pandas as pd
 from pathlib import Path
 
@@ -31,7 +32,7 @@ def map_tn_port(modelo):
     
     modelo = str(modelo)
     
-    if "6655" in modelo:
+    if "6655" in modelo or "6672" in modelo:
         return "TN_IDL_C"
     elif "6647" in modelo or "6651" in modelo:
         return "TN_IDL_B"
@@ -64,6 +65,7 @@ def encontrar_coluna(df, palavras):
 # =========================
 
 rfp = pd.read_excel(RFP_FILE, sheet_name="4G")
+rfp = filtrar_erbs_validas(rfp)
 rfp = normalizar_colunas(rfp)
 
 ip = pd.read_excel(IP_FILE)

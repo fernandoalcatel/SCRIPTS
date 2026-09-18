@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hello xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+<capabilities>
+<capability>urn:ietf:params:netconf:base:1.0</capability>
+</capabilities>
+</hello>
+]]>]]>
+<rpc message-id="1" xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+<edit-config>
+<target>
+<running />
+</target>
+<config xmlns:xc="urn:ietf:params:xml:ns:netconf:base:1.0">
+<ManagedElement xmlns="urn:com:ericsson:ecim:ComTop">
+<managedElementId>M4QL1_PA</managedElementId>
+<GNBCUCPFunction xmlns="urn:com:ericsson:ecim:GNBCUCP">
+<gNBCUCPFunctionId>1</gNBCUCPFunctionId>
+<gNBId>5312123</gNBId>
+<gNBIdLength>26</gNBIdLength>
+<maxCommonProcTime>30</maxCommonProcTime>
+<maxNgRetryTime>30</maxNgRetryTime>
+<nasInactivityTime>5</nasInactivityTime>
+<ngcDedProcTime>5</ngcDedProcTime>
+<pLMNId struct="PLMNId">
+<mcc>724</mcc>
+<mnc>11</mnc>
+</pLMNId>
+<EndpointResource>
+<endpointResourceId>1</endpointResourceId>
+<LocalSctpEndpoint>
+<interfaceUsed>X2</interfaceUsed>
+<localSctpEndpointId>2</localSctpEndpointId>
+<sctpEndpointRef>ManagedElement=M4QL1_PA,Transport=1,SctpEndpoint=2</sctpEndpointRef>
+</LocalSctpEndpoint>
+<LocalSctpEndpoint>
+<interfaceUsed>F1</interfaceUsed>
+<localSctpEndpointId>1</localSctpEndpointId>
+<sctpEndpointRef>ManagedElement=M4QL1_PA,Transport=1,SctpEndpoint=F1_NRCUCP</sctpEndpointRef>
+</LocalSctpEndpoint>
+<LocalSctpEndpoint>
+<interfaceUsed>XN</interfaceUsed>
+<localSctpEndpointId>3</localSctpEndpointId>
+<sctpEndpointRef>ManagedElement=M4QL1_PA,Transport=1,SctpEndpoint=XN</sctpEndpointRef>
+</LocalSctpEndpoint>
+<LocalSctpEndpoint>
+<interfaceUsed>NG</interfaceUsed>
+<localSctpEndpointId>NG</localSctpEndpointId>
+<sctpEndpointRef>ManagedElement=M4QL1_PA,Transport=1,SctpEndpoint=NG</sctpEndpointRef>
+</LocalSctpEndpoint>
+</EndpointResource>
+<tDcOverall>7</tDcOverall>
+</GNBCUCPFunction>
+<GNBCUCPFunction xmlns="urn:com:ericsson:ecim:GNBCUCP">
+<gNBCUCPFunctionId>1</gNBCUCPFunctionId>
+<endpointResourceRef>ManagedElement=M4QL1_PA,GNBCUCPFunction=1,EndpointResource=1</endpointResourceRef>
+</GNBCUCPFunction>
+</ManagedElement>
+</config>
+</edit-config>
+</rpc>
+]]>]]>
+<rpc message-id="Closing" xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+<close-session></close-session>
+</rpc>
+]]>]]>

@@ -1,0 +1,1064 @@
+
+
+/////// TNZR252 ///////
+/////// RRU ////////////////////////////////////////////////////////////////////////
+crn Equipment=1,FieldReplaceableUnit=RRU-53
+administrativeState 1
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=A
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=B
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=C
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=D
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=R
+administrativeState 0
+vswrSupervisionActive false
+vswrSupervisionSensitivity -1
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RiPort=DATA_1
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RiPort=DATA_2
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,AlarmPort=1
+administrativeState 0
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,AlarmPort=2
+administrativeState 0
+end
+////////////////////////// AntennaUnitGroup=1
+crn Equipment=1,AntennaUnitGroup=1
+end
+crn Equipment=1,AntennaUnitGroup=1,AntennaUnit=1
+mechanicalAntennaTilt 0
+end
+crn Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1
+maxTotalTilt 900
+minTotalTilt -900
+end
+crn Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=1
+end
+crn Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=2
+end
+
+crn Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=3
+end
+crn Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=4
+end
+
+
+crn Equipment=1,AntennaUnitGroup=1,RfBranch=1-1
+auPortRef Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=1
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=A
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+crn Equipment=1,AntennaUnitGroup=1,RfBranch=1-2
+auPortRef Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=2
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=B
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+
+crn Equipment=1,AntennaUnitGroup=1,RfBranch=1-3
+auPortRef Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=3
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=C
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+crn Equipment=1,AntennaUnitGroup=1,RfBranch=1-4
+auPortRef Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=4
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=D
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+
+
+////////////SEF//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn NodeSupport=1,SectorEquipmentFunction=1
+administrativeState 1
+rfBranchRef Equipment=1,AntennaUnitGroup=1,RfBranch=1-1 Equipment=1,AntennaUnitGroup=1,RfBranch=1-2 Equipment=1,AntennaUnitGroup=1,RfBranch=1-3 Equipment=1,AntennaUnitGroup=1,RfBranch=1-4
+end
+/////////SC////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,SectorCarrier=TNZR252
+configuredMaxTxPower 66000
+noOfRxAntennas 32
+noOfTxAntennas 32
+prsEnabled TRUE
+rfBranchRxRef Equipment=1,AntennaUnitGroup=1,RfBranch=1-1 Equipment=1,AntennaUnitGroup=1,RfBranch=1-2 Equipment=1,AntennaUnitGroup=1,RfBranch=1-3 Equipment=1,AntennaUnitGroup=1,RfBranch=1-4
+rfBranchTxRef Equipment=1,AntennaUnitGroup=1,RfBranch=1-1 Equipment=1,AntennaUnitGroup=1,RfBranch=1-2 Equipment=1,AntennaUnitGroup=1,RfBranch=1-3 Equipment=1,AntennaUnitGroup=1,RfBranch=1-4
+sectorFunctionRef SectorEquipmentFunction=1
+end
+///CellFDD///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,EUtranCellFDD=TNZR252
+additionalPlmnList mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2
+cellId 211
+dlChannelBandwidth 20000
+ulChannelBandwidth 20000
+earfcndl 3350
+earfcnul 21350
+primaryPlmnReserved TRUE
+physicalLayerCellIdGroup 18
+physicalLayerSubCellId 0
+rachRootSequence 702
+sectorCarrierRef ENodeBFunction=1,SectorCarrier=TNZR252
+tac 51791
+cellBarred 0
+userLabel TNZR252
+end
+
+
+/////// TNZR262 ///////
+/////// RRU ////////////////////////////////////////////////////////////////////////
+crn Equipment=1,FieldReplaceableUnit=RRU-53
+administrativeState 1
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=A
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=B
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=C
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=D
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=R
+administrativeState 0
+vswrSupervisionActive false
+vswrSupervisionSensitivity -1
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RiPort=DATA_1
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RiPort=DATA_2
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,AlarmPort=1
+administrativeState 0
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,AlarmPort=2
+administrativeState 0
+end
+////////////////////////// AntennaUnitGroup=3
+crn Equipment=1,AntennaUnitGroup=3
+end
+crn Equipment=1,AntennaUnitGroup=3,AntennaUnit=1
+mechanicalAntennaTilt 0
+end
+crn Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1
+maxTotalTilt 900
+minTotalTilt -900
+end
+crn Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=1
+end
+crn Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=2
+end
+
+crn Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=3
+end
+crn Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=4
+end
+
+
+crn Equipment=1,AntennaUnitGroup=3,RfBranch=3-1
+auPortRef Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=1
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=A
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+crn Equipment=1,AntennaUnitGroup=3,RfBranch=3-2
+auPortRef Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=2
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=B
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+
+crn Equipment=1,AntennaUnitGroup=3,RfBranch=3-3
+auPortRef Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=3
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=C
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+crn Equipment=1,AntennaUnitGroup=3,RfBranch=3-4
+auPortRef Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=4
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=D
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+
+
+////////////SEF//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn NodeSupport=1,SectorEquipmentFunction=3
+administrativeState 1
+rfBranchRef Equipment=1,AntennaUnitGroup=3,RfBranch=3-1 Equipment=1,AntennaUnitGroup=3,RfBranch=3-2 Equipment=1,AntennaUnitGroup=3,RfBranch=3-3 Equipment=1,AntennaUnitGroup=3,RfBranch=3-4
+end
+/////////SC////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,SectorCarrier=TNZR262
+configuredMaxTxPower 66000
+noOfRxAntennas 32
+noOfTxAntennas 32
+prsEnabled TRUE
+rfBranchRxRef Equipment=1,AntennaUnitGroup=3,RfBranch=3-1 Equipment=1,AntennaUnitGroup=3,RfBranch=3-2 Equipment=1,AntennaUnitGroup=3,RfBranch=3-3 Equipment=1,AntennaUnitGroup=3,RfBranch=3-4
+rfBranchTxRef Equipment=1,AntennaUnitGroup=3,RfBranch=3-1 Equipment=1,AntennaUnitGroup=3,RfBranch=3-2 Equipment=1,AntennaUnitGroup=3,RfBranch=3-3 Equipment=1,AntennaUnitGroup=3,RfBranch=3-4
+sectorFunctionRef SectorEquipmentFunction=3
+end
+///CellFDD///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,EUtranCellFDD=TNZR262
+additionalPlmnList mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2
+cellId 212
+dlChannelBandwidth 20000
+ulChannelBandwidth 20000
+earfcndl 3350
+earfcnul 21350
+primaryPlmnReserved TRUE
+physicalLayerCellIdGroup 20
+physicalLayerSubCellId 2
+rachRootSequence 710
+sectorCarrierRef ENodeBFunction=1,SectorCarrier=TNZR262
+tac 51791
+cellBarred 0
+userLabel TNZR262
+end
+
+
+/////// UNZR252 ///////
+/////// RRU ////////////////////////////////////////////////////////////////////////
+crn Equipment=1,FieldReplaceableUnit=RRU-53
+administrativeState 1
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=A
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=B
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=C
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=D
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=R
+administrativeState 0
+vswrSupervisionActive false
+vswrSupervisionSensitivity -1
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RiPort=DATA_1
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RiPort=DATA_2
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,AlarmPort=1
+administrativeState 0
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,AlarmPort=2
+administrativeState 0
+end
+////////////////////////// AntennaUnitGroup=1
+crn Equipment=1,AntennaUnitGroup=1
+end
+crn Equipment=1,AntennaUnitGroup=1,AntennaUnit=1
+mechanicalAntennaTilt 0
+end
+crn Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1
+maxTotalTilt 900
+minTotalTilt -900
+end
+crn Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=1
+end
+crn Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=2
+end
+
+crn Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=3
+end
+crn Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=4
+end
+
+
+crn Equipment=1,AntennaUnitGroup=1,RfBranch=1-1
+auPortRef Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=1
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=A
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+crn Equipment=1,AntennaUnitGroup=1,RfBranch=1-2
+auPortRef Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=2
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=B
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+
+crn Equipment=1,AntennaUnitGroup=1,RfBranch=1-3
+auPortRef Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=3
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=C
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+crn Equipment=1,AntennaUnitGroup=1,RfBranch=1-4
+auPortRef Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=4
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=D
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+
+
+////////////SEF//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn NodeSupport=1,SectorEquipmentFunction=1
+administrativeState 1
+rfBranchRef Equipment=1,AntennaUnitGroup=1,RfBranch=1-1 Equipment=1,AntennaUnitGroup=1,RfBranch=1-2 Equipment=1,AntennaUnitGroup=1,RfBranch=1-3 Equipment=1,AntennaUnitGroup=1,RfBranch=1-4
+end
+/////////SC////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,SectorCarrier=UNZR252
+configuredMaxTxPower 53000
+noOfRxAntennas 32
+noOfTxAntennas 32
+prsEnabled TRUE
+rfBranchRxRef Equipment=1,AntennaUnitGroup=1,RfBranch=1-1 Equipment=1,AntennaUnitGroup=1,RfBranch=1-2 Equipment=1,AntennaUnitGroup=1,RfBranch=1-3 Equipment=1,AntennaUnitGroup=1,RfBranch=1-4
+rfBranchTxRef Equipment=1,AntennaUnitGroup=1,RfBranch=1-1 Equipment=1,AntennaUnitGroup=1,RfBranch=1-2 Equipment=1,AntennaUnitGroup=1,RfBranch=1-3 Equipment=1,AntennaUnitGroup=1,RfBranch=1-4
+sectorFunctionRef SectorEquipmentFunction=1
+end
+///CellFDD///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,EUtranCellFDD=UNZR252
+additionalPlmnList mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2
+cellId 161
+dlChannelBandwidth 20000
+ulChannelBandwidth 20000
+earfcndl 450
+earfcnul 18450
+primaryPlmnReserved TRUE
+physicalLayerCellIdGroup 18
+physicalLayerSubCellId 0
+rachRootSequence 702
+sectorCarrierRef ENodeBFunction=1,SectorCarrier=UNZR252
+tac 51791
+cellBarred 0
+userLabel UNZR252
+end
+
+
+/////// UNZR262 ///////
+/////// RRU ////////////////////////////////////////////////////////////////////////
+crn Equipment=1,FieldReplaceableUnit=RRU-53
+administrativeState 1
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=A
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=B
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=C
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=D
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=R
+administrativeState 0
+vswrSupervisionActive false
+vswrSupervisionSensitivity -1
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RiPort=DATA_1
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RiPort=DATA_2
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,AlarmPort=1
+administrativeState 0
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,AlarmPort=2
+administrativeState 0
+end
+////////////////////////// AntennaUnitGroup=3
+crn Equipment=1,AntennaUnitGroup=3
+end
+crn Equipment=1,AntennaUnitGroup=3,AntennaUnit=1
+mechanicalAntennaTilt 0
+end
+crn Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1
+maxTotalTilt 900
+minTotalTilt -900
+end
+crn Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=1
+end
+crn Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=2
+end
+
+crn Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=3
+end
+crn Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=4
+end
+
+
+crn Equipment=1,AntennaUnitGroup=3,RfBranch=3-1
+auPortRef Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=1
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=A
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+crn Equipment=1,AntennaUnitGroup=3,RfBranch=3-2
+auPortRef Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=2
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=B
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+
+crn Equipment=1,AntennaUnitGroup=3,RfBranch=3-3
+auPortRef Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=3
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=C
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+crn Equipment=1,AntennaUnitGroup=3,RfBranch=3-4
+auPortRef Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=4
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=D
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+
+
+////////////SEF//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn NodeSupport=1,SectorEquipmentFunction=3
+administrativeState 1
+rfBranchRef Equipment=1,AntennaUnitGroup=3,RfBranch=3-1 Equipment=1,AntennaUnitGroup=3,RfBranch=3-2 Equipment=1,AntennaUnitGroup=3,RfBranch=3-3 Equipment=1,AntennaUnitGroup=3,RfBranch=3-4
+end
+/////////SC////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,SectorCarrier=UNZR262
+configuredMaxTxPower 53000
+noOfRxAntennas 32
+noOfTxAntennas 32
+prsEnabled TRUE
+rfBranchRxRef Equipment=1,AntennaUnitGroup=3,RfBranch=3-1 Equipment=1,AntennaUnitGroup=3,RfBranch=3-2 Equipment=1,AntennaUnitGroup=3,RfBranch=3-3 Equipment=1,AntennaUnitGroup=3,RfBranch=3-4
+rfBranchTxRef Equipment=1,AntennaUnitGroup=3,RfBranch=3-1 Equipment=1,AntennaUnitGroup=3,RfBranch=3-2 Equipment=1,AntennaUnitGroup=3,RfBranch=3-3 Equipment=1,AntennaUnitGroup=3,RfBranch=3-4
+sectorFunctionRef SectorEquipmentFunction=3
+end
+///CellFDD///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,EUtranCellFDD=UNZR262
+additionalPlmnList mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2
+cellId 162
+dlChannelBandwidth 20000
+ulChannelBandwidth 20000
+earfcndl 450
+earfcnul 18450
+primaryPlmnReserved TRUE
+physicalLayerCellIdGroup 20
+physicalLayerSubCellId 2
+rachRootSequence 710
+sectorCarrierRef ENodeBFunction=1,SectorCarrier=UNZR262
+tac 51791
+cellBarred 0
+userLabel UNZR262
+end
+
+
+/////// VNZR252 ///////
+/////// RRU ////////////////////////////////////////////////////////////////////////
+crn Equipment=1,FieldReplaceableUnit=RRU-53
+administrativeState 1
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=A
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=B
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=C
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=D
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=R
+administrativeState 0
+vswrSupervisionActive false
+vswrSupervisionSensitivity -1
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RiPort=DATA_1
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RiPort=DATA_2
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,AlarmPort=1
+administrativeState 0
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,AlarmPort=2
+administrativeState 0
+end
+////////////////////////// AntennaUnitGroup=1
+crn Equipment=1,AntennaUnitGroup=1
+end
+crn Equipment=1,AntennaUnitGroup=1,AntennaUnit=1
+mechanicalAntennaTilt 0
+end
+crn Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1
+maxTotalTilt 900
+minTotalTilt -900
+end
+crn Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=1
+end
+crn Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=2
+end
+
+crn Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=3
+end
+crn Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=4
+end
+
+
+crn Equipment=1,AntennaUnitGroup=1,RfBranch=1-1
+auPortRef Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=1
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=A
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+crn Equipment=1,AntennaUnitGroup=1,RfBranch=1-2
+auPortRef Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=2
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=B
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+
+crn Equipment=1,AntennaUnitGroup=1,RfBranch=1-3
+auPortRef Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=3
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=C
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+crn Equipment=1,AntennaUnitGroup=1,RfBranch=1-4
+auPortRef Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=4
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=D
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+
+
+////////////SEF//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn NodeSupport=1,SectorEquipmentFunction=1
+administrativeState 1
+rfBranchRef Equipment=1,AntennaUnitGroup=1,RfBranch=1-1 Equipment=1,AntennaUnitGroup=1,RfBranch=1-2 Equipment=1,AntennaUnitGroup=1,RfBranch=1-3 Equipment=1,AntennaUnitGroup=1,RfBranch=1-4
+end
+/////////SC////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,SectorCarrier=VNZR252
+configuredMaxTxPower 26000
+noOfRxAntennas 32
+noOfTxAntennas 32
+prsEnabled TRUE
+rfBranchRxRef Equipment=1,AntennaUnitGroup=1,RfBranch=1-1 Equipment=1,AntennaUnitGroup=1,RfBranch=1-2 Equipment=1,AntennaUnitGroup=1,RfBranch=1-3 Equipment=1,AntennaUnitGroup=1,RfBranch=1-4
+rfBranchTxRef Equipment=1,AntennaUnitGroup=1,RfBranch=1-1 Equipment=1,AntennaUnitGroup=1,RfBranch=1-2 Equipment=1,AntennaUnitGroup=1,RfBranch=1-3 Equipment=1,AntennaUnitGroup=1,RfBranch=1-4
+sectorFunctionRef SectorEquipmentFunction=1
+end
+///CellFDD///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,EUtranCellFDD=VNZR252
+additionalPlmnList mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2
+cellId 111
+dlChannelBandwidth 10000
+ulChannelBandwidth 10000
+earfcndl 1800
+earfcnul 19800
+primaryPlmnReserved TRUE
+physicalLayerCellIdGroup 18
+physicalLayerSubCellId 0
+rachRootSequence 702
+sectorCarrierRef ENodeBFunction=1,SectorCarrier=VNZR252
+tac 51791
+cellBarred 0
+userLabel VNZR252
+end
+
+
+/////// VNZR262 ///////
+/////// RRU ////////////////////////////////////////////////////////////////////////
+crn Equipment=1,FieldReplaceableUnit=RRU-53
+administrativeState 1
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=A
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=B
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=C
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=D
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=R
+administrativeState 0
+vswrSupervisionActive false
+vswrSupervisionSensitivity -1
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RiPort=DATA_1
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RiPort=DATA_2
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,AlarmPort=1
+administrativeState 0
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,AlarmPort=2
+administrativeState 0
+end
+////////////////////////// AntennaUnitGroup=3
+crn Equipment=1,AntennaUnitGroup=3
+end
+crn Equipment=1,AntennaUnitGroup=3,AntennaUnit=1
+mechanicalAntennaTilt 0
+end
+crn Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1
+maxTotalTilt 900
+minTotalTilt -900
+end
+crn Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=1
+end
+crn Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=2
+end
+
+crn Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=3
+end
+crn Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=4
+end
+
+
+crn Equipment=1,AntennaUnitGroup=3,RfBranch=3-1
+auPortRef Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=1
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=A
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+crn Equipment=1,AntennaUnitGroup=3,RfBranch=3-2
+auPortRef Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=2
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=B
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+
+crn Equipment=1,AntennaUnitGroup=3,RfBranch=3-3
+auPortRef Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=3
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=C
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+crn Equipment=1,AntennaUnitGroup=3,RfBranch=3-4
+auPortRef Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=4
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=D
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+
+
+////////////SEF//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn NodeSupport=1,SectorEquipmentFunction=3
+administrativeState 1
+rfBranchRef Equipment=1,AntennaUnitGroup=3,RfBranch=3-1 Equipment=1,AntennaUnitGroup=3,RfBranch=3-2 Equipment=1,AntennaUnitGroup=3,RfBranch=3-3 Equipment=1,AntennaUnitGroup=3,RfBranch=3-4
+end
+/////////SC////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,SectorCarrier=VNZR262
+configuredMaxTxPower 26000
+noOfRxAntennas 32
+noOfTxAntennas 32
+prsEnabled TRUE
+rfBranchRxRef Equipment=1,AntennaUnitGroup=3,RfBranch=3-1 Equipment=1,AntennaUnitGroup=3,RfBranch=3-2 Equipment=1,AntennaUnitGroup=3,RfBranch=3-3 Equipment=1,AntennaUnitGroup=3,RfBranch=3-4
+rfBranchTxRef Equipment=1,AntennaUnitGroup=3,RfBranch=3-1 Equipment=1,AntennaUnitGroup=3,RfBranch=3-2 Equipment=1,AntennaUnitGroup=3,RfBranch=3-3 Equipment=1,AntennaUnitGroup=3,RfBranch=3-4
+sectorFunctionRef SectorEquipmentFunction=3
+end
+///CellFDD///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,EUtranCellFDD=VNZR262
+additionalPlmnList mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2
+cellId 112
+dlChannelBandwidth 10000
+ulChannelBandwidth 10000
+earfcndl 1800
+earfcnul 19800
+primaryPlmnReserved TRUE
+physicalLayerCellIdGroup 20
+physicalLayerSubCellId 2
+rachRootSequence 710
+sectorCarrierRef ENodeBFunction=1,SectorCarrier=VNZR262
+tac 51791
+cellBarred 0
+userLabel VNZR262
+end
+
+
+/////// CNZR252 ///////
+/////// RRU ////////////////////////////////////////////////////////////////////////
+crn Equipment=1,FieldReplaceableUnit=RRU-53
+administrativeState 1
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=A
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=B
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=C
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=D
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=R
+administrativeState 0
+vswrSupervisionActive false
+vswrSupervisionSensitivity -1
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RiPort=DATA_1
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RiPort=DATA_2
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,AlarmPort=1
+administrativeState 0
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,AlarmPort=2
+administrativeState 0
+end
+////////////////////////// AntennaUnitGroup=1
+crn Equipment=1,AntennaUnitGroup=1
+end
+crn Equipment=1,AntennaUnitGroup=1,AntennaUnit=1
+mechanicalAntennaTilt 0
+end
+crn Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1
+maxTotalTilt 900
+minTotalTilt -900
+end
+crn Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=1
+end
+crn Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=2
+end
+
+crn Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=3
+end
+crn Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=4
+end
+
+
+crn Equipment=1,AntennaUnitGroup=1,RfBranch=1-1
+auPortRef Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=1
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=A
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+crn Equipment=1,AntennaUnitGroup=1,RfBranch=1-2
+auPortRef Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=2
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=B
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+
+crn Equipment=1,AntennaUnitGroup=1,RfBranch=1-3
+auPortRef Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=3
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=C
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+crn Equipment=1,AntennaUnitGroup=1,RfBranch=1-4
+auPortRef Equipment=1,AntennaUnitGroup=1,AntennaUnit=1,AntennaSubunit=1,AuPort=4
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=D
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+
+
+////////////SEF//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn NodeSupport=1,SectorEquipmentFunction=1
+administrativeState 1
+rfBranchRef Equipment=1,AntennaUnitGroup=1,RfBranch=1-1 Equipment=1,AntennaUnitGroup=1,RfBranch=1-2 Equipment=1,AntennaUnitGroup=1,RfBranch=1-3 Equipment=1,AntennaUnitGroup=1,RfBranch=1-4
+end
+/////////SC////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,SectorCarrier=CNZR252
+configuredMaxTxPower 26000
+noOfRxAntennas 32
+noOfTxAntennas 32
+prsEnabled TRUE
+rfBranchRxRef Equipment=1,AntennaUnitGroup=1,RfBranch=1-1 Equipment=1,AntennaUnitGroup=1,RfBranch=1-2 Equipment=1,AntennaUnitGroup=1,RfBranch=1-3 Equipment=1,AntennaUnitGroup=1,RfBranch=1-4
+rfBranchTxRef Equipment=1,AntennaUnitGroup=1,RfBranch=1-1 Equipment=1,AntennaUnitGroup=1,RfBranch=1-2 Equipment=1,AntennaUnitGroup=1,RfBranch=1-3 Equipment=1,AntennaUnitGroup=1,RfBranch=1-4
+sectorFunctionRef SectorEquipmentFunction=1
+end
+///CellFDD///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,EUtranCellFDD=CNZR252
+additionalPlmnList mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2
+cellId 141
+dlChannelBandwidth 10000
+ulChannelBandwidth 10000
+earfcndl 1250
+earfcnul 19250
+primaryPlmnReserved TRUE
+physicalLayerCellIdGroup 18
+physicalLayerSubCellId 0
+rachRootSequence 702
+sectorCarrierRef ENodeBFunction=1,SectorCarrier=CNZR252
+tac 51791
+cellBarred 0
+userLabel CNZR252
+end
+
+
+/////// CNZR262 ///////
+/////// RRU ////////////////////////////////////////////////////////////////////////
+crn Equipment=1,FieldReplaceableUnit=RRU-53
+administrativeState 1
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=A
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=B
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=C
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=D
+administrativeState 1
+vswrSupervisionActive true
+vswrSupervisionSensitivity 100
+end
+
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RfPort=R
+administrativeState 0
+vswrSupervisionActive false
+vswrSupervisionSensitivity -1
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RiPort=DATA_1
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,RiPort=DATA_2
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,AlarmPort=1
+administrativeState 0
+end
+crn Equipment=1,FieldReplaceableUnit=RRU-53,AlarmPort=2
+administrativeState 0
+end
+////////////////////////// AntennaUnitGroup=3
+crn Equipment=1,AntennaUnitGroup=3
+end
+crn Equipment=1,AntennaUnitGroup=3,AntennaUnit=1
+mechanicalAntennaTilt 0
+end
+crn Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1
+maxTotalTilt 900
+minTotalTilt -900
+end
+crn Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=1
+end
+crn Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=2
+end
+
+crn Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=3
+end
+crn Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=4
+end
+
+
+crn Equipment=1,AntennaUnitGroup=3,RfBranch=3-1
+auPortRef Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=1
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=A
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+crn Equipment=1,AntennaUnitGroup=3,RfBranch=3-2
+auPortRef Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=2
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=B
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+
+crn Equipment=1,AntennaUnitGroup=3,RfBranch=3-3
+auPortRef Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=3
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=C
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+crn Equipment=1,AntennaUnitGroup=3,RfBranch=3-4
+auPortRef Equipment=1,AntennaUnitGroup=3,AntennaUnit=1,AntennaSubunit=1,AuPort=4
+dlAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+dlTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+rfPortRef FieldReplaceableUnit=RRU-53,RfPort=D
+ulAttenuation 0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+ulTrafficDelay 20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20
+end
+
+
+////////////SEF//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn NodeSupport=1,SectorEquipmentFunction=3
+administrativeState 1
+rfBranchRef Equipment=1,AntennaUnitGroup=3,RfBranch=3-1 Equipment=1,AntennaUnitGroup=3,RfBranch=3-2 Equipment=1,AntennaUnitGroup=3,RfBranch=3-3 Equipment=1,AntennaUnitGroup=3,RfBranch=3-4
+end
+/////////SC////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,SectorCarrier=CNZR262
+configuredMaxTxPower 26000
+noOfRxAntennas 32
+noOfTxAntennas 32
+prsEnabled TRUE
+rfBranchRxRef Equipment=1,AntennaUnitGroup=3,RfBranch=3-1 Equipment=1,AntennaUnitGroup=3,RfBranch=3-2 Equipment=1,AntennaUnitGroup=3,RfBranch=3-3 Equipment=1,AntennaUnitGroup=3,RfBranch=3-4
+rfBranchTxRef Equipment=1,AntennaUnitGroup=3,RfBranch=3-1 Equipment=1,AntennaUnitGroup=3,RfBranch=3-2 Equipment=1,AntennaUnitGroup=3,RfBranch=3-3 Equipment=1,AntennaUnitGroup=3,RfBranch=3-4
+sectorFunctionRef SectorEquipmentFunction=3
+end
+///CellFDD///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,EUtranCellFDD=CNZR262
+additionalPlmnList mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2
+cellId 142
+dlChannelBandwidth 10000
+ulChannelBandwidth 10000
+earfcndl 1250
+earfcnul 19250
+primaryPlmnReserved TRUE
+physicalLayerCellIdGroup 20
+physicalLayerSubCellId 2
+rachRootSequence 710
+sectorCarrierRef ENodeBFunction=1,SectorCarrier=CNZR262
+tac 51791
+cellBarred 0
+userLabel CNZR262
+end

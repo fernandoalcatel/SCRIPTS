@@ -1,3 +1,4 @@
+from validacao_erbs import filtrar_erbs_validas
 import pandas as pd
 import os
 import sys
@@ -8,6 +9,7 @@ import sys
 ARQUIVO_EXCEL = r"C:\SCRIPTS\RFP_MASTER.xlsx"
 ABA = "4G"
 BASE_PATH = r"C:\SCRIPTS"
+RADIO_PREFIX = "AIR" if "--digital" in sys.argv else "RRU"
 
 # ==============================
 # NORMALIZAR COLUNAS
@@ -50,7 +52,7 @@ def gerar_rilink_principal(rru_position, riport):
     return f"""/////// Rilink {rru_position} ///////
 cr Equipment=1,RiLink={rru_position}
 FieldReplaceableUnit=1,RiPort={riport} #riPortRef1
-FieldReplaceableUnit=RRU-{rru_position},RiPort=DATA_1 #riPortRef2
+FieldReplaceableUnit={RADIO_PREFIX}-{rru_position},RiPort=DATA_1 #riPortRef2
 lset Equipment=1,RiLink={rru_position}$ fronthaulDeviceLineRate 0
 lset Equipment=1,RiLink={rru_position}$ transportType 0
 """
@@ -58,8 +60,8 @@ lset Equipment=1,RiLink={rru_position}$ transportType 0
 def gerar_cascata(rilink_cascata, origem):
     return f"""/////// Rilink {rilink_cascata} ///////
 cr Equipment=1,RiLink={rilink_cascata}
-FieldReplaceableUnit=RRU-{origem},RiPort=DATA_2 #riPortRef1
-FieldReplaceableUnit=RRU-{rilink_cascata},RiPort=DATA_1 #riPortRef2
+FieldReplaceableUnit={RADIO_PREFIX}-{origem},RiPort=DATA_2 #riPortRef1
+FieldReplaceableUnit={RADIO_PREFIX}-{rilink_cascata},RiPort=DATA_1 #riPortRef2
 lset Equipment=1,RiLink={rilink_cascata}$ fronthaulDeviceLineRate 0
 lset Equipment=1,RiLink={rilink_cascata}$ transportType 0
 """
@@ -69,6 +71,7 @@ lset Equipment=1,RiLink={rilink_cascata}$ transportType 0
 # ==============================
 try:
     df = pd.read_excel(ARQUIVO_EXCEL, sheet_name=ABA)
+    df = filtrar_erbs_validas(df)
 except Exception as e:
     print(f"\n❌ Erro ao ler Excel: {e}")
     sys.exit(1)
@@ -133,7 +136,7 @@ for site, grupo in df.groupby("PSIGLA_ERB_UF"):
         print(f"⚠️ Pasta não encontrada: {pasta_site}")
         continue
 
-    nome_arquivo = f"08_RILINK_{site}.xml"
+    nome_arquivo = f"08_RILINK_{site}.mos"
     caminho_arquivo = os.path.join(pasta_site, nome_arquivo)
 
     with open(caminho_arquivo, "w", encoding="utf-8") as f:

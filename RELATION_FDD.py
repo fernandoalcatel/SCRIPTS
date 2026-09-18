@@ -1,3 +1,4 @@
+from validacao_erbs import filtrar_erbs_validas
 import pandas as pd
 from pathlib import Path
 
@@ -9,6 +10,7 @@ arquivo_destino = Path(r"C:\python\RELATION_4G_4G\4G_4G.xlsx")
 
 # === 1. COPIAR ABA 4G ===
 df_4g = pd.read_excel(arquivo_origem, sheet_name="4G")
+df_4g = filtrar_erbs_validas(df_4g)
 
 with pd.ExcelWriter(arquivo_destino, engine="openpyxl") as writer:
     df_4g.to_excel(writer, index=False, sheet_name="4G")
@@ -18,6 +20,7 @@ arquivo_excel = arquivo_destino
 
 # === LEITURA ===
 df = pd.read_excel(arquivo_excel)
+df = filtrar_erbs_validas(df)
 df.columns = df.columns.str.strip()
 
 df = df[["[P]SIGLA_ERB_UF", "[P]SIGLA_LOGICA", "[P]DL_EARFCN"]].dropna()

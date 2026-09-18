@@ -1,0 +1,516 @@
+
+
+/////// RRU ////////////////////////////////////////////////////////////////////////
+crn Equipment=1,FieldReplaceableUnit=AIR-53
+administrativeState 1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,Transceiver=1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,RiPort=DATA_1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,RiPort=DATA_2
+end
+////////////SEF//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn NodeSupport=1,SectorEquipmentFunction=1
+administrativeState 1
+rfBranchRef Equipment=1,FieldReplaceableUnit=AIR-53,Transceiver=1
+end
+/////////SC////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,SectorCarrier=TNZR252
+configuredMaxTxPower 66000
+noOfRxAntennas 32
+prsEnabled TRUE
+rfBranchRxRef 
+rfBranchTxRef 
+sectorFunctionRef SectorEquipmentFunction=1
+end
+///CellTDD///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,EUtranCellTDD=TNZR252
+subframeAssignment 1
+additionalPlmnList mcc=724,mnc=11,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2
+cellId 211
+channelBandwidth 20000
+earfcn 3350
+primaryPlmnReserved TRUE
+physicalLayerCellIdGroup 18
+physicalLayerSubCellId 0
+rachRootSequence 702
+sectorCarrierRef ENodeBFunction=1,SectorCarrier=TNZR252
+tac 51791
+cellBarred 0
+userLabel TNZR252
+cellDefinedPrimaryPlmnId d
+end
+
+
+/////// RRU ////////////////////////////////////////////////////////////////////////
+crn Equipment=1,FieldReplaceableUnit=AIR-53
+administrativeState 1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,Transceiver=1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,RiPort=DATA_1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,RiPort=DATA_2
+end
+////////////SEF//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn NodeSupport=1,SectorEquipmentFunction=3
+administrativeState 1
+rfBranchRef Equipment=1,FieldReplaceableUnit=AIR-53,Transceiver=1
+end
+/////////SC////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,SectorCarrier=TNZR262
+configuredMaxTxPower 66000
+noOfRxAntennas 32
+prsEnabled TRUE
+rfBranchRxRef 
+rfBranchTxRef 
+sectorFunctionRef SectorEquipmentFunction=3
+end
+///CellTDD///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,EUtranCellTDD=TNZR262
+subframeAssignment 1
+additionalPlmnList mcc=724,mnc=11,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2
+cellId 212
+channelBandwidth 20000
+earfcn 3350
+primaryPlmnReserved TRUE
+physicalLayerCellIdGroup 20
+physicalLayerSubCellId 2
+rachRootSequence 710
+sectorCarrierRef ENodeBFunction=1,SectorCarrier=TNZR262
+tac 51791
+cellBarred 0
+userLabel TNZR262
+cellDefinedPrimaryPlmnId d
+end
+
+
+/////// RRU ////////////////////////////////////////////////////////////////////////
+crn Equipment=1,FieldReplaceableUnit=AIR-53
+administrativeState 1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,Transceiver=1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,RiPort=DATA_1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,RiPort=DATA_2
+end
+////////////SEF//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn NodeSupport=1,SectorEquipmentFunction=5
+administrativeState 1
+rfBranchRef Equipment=1,FieldReplaceableUnit=AIR-53,Transceiver=1
+end
+/////////SC////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,SectorCarrier=TNZR272
+configuredMaxTxPower 66000
+noOfRxAntennas 32
+prsEnabled TRUE
+rfBranchRxRef 
+rfBranchTxRef 
+sectorFunctionRef SectorEquipmentFunction=5
+end
+///CellTDD///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,EUtranCellTDD=TNZR272
+subframeAssignment 1
+additionalPlmnList mcc=724,mnc=11,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2
+cellId 213
+channelBandwidth 20000
+earfcn 3350
+primaryPlmnReserved TRUE
+physicalLayerCellIdGroup 23
+physicalLayerSubCellId 1
+rachRootSequence 406
+sectorCarrierRef ENodeBFunction=1,SectorCarrier=TNZR272
+tac 51791
+cellBarred 0
+userLabel TNZR272
+cellDefinedPrimaryPlmnId d
+end
+
+
+/////// RRU ////////////////////////////////////////////////////////////////////////
+crn Equipment=1,FieldReplaceableUnit=AIR-53
+administrativeState 1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,Transceiver=1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,RiPort=DATA_1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,RiPort=DATA_2
+end
+////////////SEF//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn NodeSupport=1,SectorEquipmentFunction=1
+administrativeState 1
+rfBranchRef Equipment=1,FieldReplaceableUnit=AIR-53,Transceiver=1
+end
+/////////SC////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,SectorCarrier=UNZR252
+configuredMaxTxPower 53000
+noOfRxAntennas 32
+prsEnabled TRUE
+rfBranchRxRef 
+rfBranchTxRef 
+sectorFunctionRef SectorEquipmentFunction=1
+end
+///CellTDD///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,EUtranCellTDD=UNZR252
+subframeAssignment 1
+additionalPlmnList mcc=724,mnc=11,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2
+cellId 161
+channelBandwidth 20000
+earfcn 450
+primaryPlmnReserved TRUE
+physicalLayerCellIdGroup 18
+physicalLayerSubCellId 0
+rachRootSequence 702
+sectorCarrierRef ENodeBFunction=1,SectorCarrier=UNZR252
+tac 51791
+cellBarred 0
+userLabel UNZR252
+cellDefinedPrimaryPlmnId d
+end
+
+
+/////// RRU ////////////////////////////////////////////////////////////////////////
+crn Equipment=1,FieldReplaceableUnit=AIR-53
+administrativeState 1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,Transceiver=1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,RiPort=DATA_1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,RiPort=DATA_2
+end
+////////////SEF//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn NodeSupport=1,SectorEquipmentFunction=3
+administrativeState 1
+rfBranchRef Equipment=1,FieldReplaceableUnit=AIR-53,Transceiver=1
+end
+/////////SC////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,SectorCarrier=UNZR262
+configuredMaxTxPower 53000
+noOfRxAntennas 32
+prsEnabled TRUE
+rfBranchRxRef 
+rfBranchTxRef 
+sectorFunctionRef SectorEquipmentFunction=3
+end
+///CellTDD///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,EUtranCellTDD=UNZR262
+subframeAssignment 1
+additionalPlmnList mcc=724,mnc=11,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2
+cellId 162
+channelBandwidth 20000
+earfcn 450
+primaryPlmnReserved TRUE
+physicalLayerCellIdGroup 20
+physicalLayerSubCellId 2
+rachRootSequence 710
+sectorCarrierRef ENodeBFunction=1,SectorCarrier=UNZR262
+tac 51791
+cellBarred 0
+userLabel UNZR262
+cellDefinedPrimaryPlmnId d
+end
+
+
+/////// RRU ////////////////////////////////////////////////////////////////////////
+crn Equipment=1,FieldReplaceableUnit=AIR-53
+administrativeState 1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,Transceiver=1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,RiPort=DATA_1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,RiPort=DATA_2
+end
+////////////SEF//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn NodeSupport=1,SectorEquipmentFunction=5
+administrativeState 1
+rfBranchRef Equipment=1,FieldReplaceableUnit=AIR-53,Transceiver=1
+end
+/////////SC////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,SectorCarrier=UNZR272
+configuredMaxTxPower 53000
+noOfRxAntennas 32
+prsEnabled TRUE
+rfBranchRxRef 
+rfBranchTxRef 
+sectorFunctionRef SectorEquipmentFunction=5
+end
+///CellTDD///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,EUtranCellTDD=UNZR272
+subframeAssignment 1
+additionalPlmnList mcc=724,mnc=11,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2
+cellId 162
+channelBandwidth 20000
+earfcn 450
+primaryPlmnReserved TRUE
+physicalLayerCellIdGroup 23
+physicalLayerSubCellId 1
+rachRootSequence 406
+sectorCarrierRef ENodeBFunction=1,SectorCarrier=UNZR272
+tac 51791
+cellBarred 0
+userLabel UNZR272
+cellDefinedPrimaryPlmnId d
+end
+
+
+/////// RRU ////////////////////////////////////////////////////////////////////////
+crn Equipment=1,FieldReplaceableUnit=AIR-53
+administrativeState 1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,Transceiver=1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,RiPort=DATA_1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,RiPort=DATA_2
+end
+////////////SEF//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn NodeSupport=1,SectorEquipmentFunction=1
+administrativeState 1
+rfBranchRef Equipment=1,FieldReplaceableUnit=AIR-53,Transceiver=1
+end
+/////////SC////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,SectorCarrier=VNZR252
+configuredMaxTxPower 26000
+noOfRxAntennas 32
+prsEnabled TRUE
+rfBranchRxRef 
+rfBranchTxRef 
+sectorFunctionRef SectorEquipmentFunction=1
+end
+///CellTDD///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,EUtranCellTDD=VNZR252
+subframeAssignment 1
+additionalPlmnList mcc=724,mnc=11,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2
+cellId 111
+channelBandwidth 10000
+earfcn 1800
+primaryPlmnReserved TRUE
+physicalLayerCellIdGroup 18
+physicalLayerSubCellId 0
+rachRootSequence 702
+sectorCarrierRef ENodeBFunction=1,SectorCarrier=VNZR252
+tac 51791
+cellBarred 0
+userLabel VNZR252
+cellDefinedPrimaryPlmnId d
+end
+
+
+/////// RRU ////////////////////////////////////////////////////////////////////////
+crn Equipment=1,FieldReplaceableUnit=AIR-53
+administrativeState 1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,Transceiver=1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,RiPort=DATA_1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,RiPort=DATA_2
+end
+////////////SEF//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn NodeSupport=1,SectorEquipmentFunction=3
+administrativeState 1
+rfBranchRef Equipment=1,FieldReplaceableUnit=AIR-53,Transceiver=1
+end
+/////////SC////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,SectorCarrier=VNZR262
+configuredMaxTxPower 26000
+noOfRxAntennas 32
+prsEnabled TRUE
+rfBranchRxRef 
+rfBranchTxRef 
+sectorFunctionRef SectorEquipmentFunction=3
+end
+///CellTDD///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,EUtranCellTDD=VNZR262
+subframeAssignment 1
+additionalPlmnList mcc=724,mnc=11,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2
+cellId 112
+channelBandwidth 10000
+earfcn 1800
+primaryPlmnReserved TRUE
+physicalLayerCellIdGroup 20
+physicalLayerSubCellId 2
+rachRootSequence 710
+sectorCarrierRef ENodeBFunction=1,SectorCarrier=VNZR262
+tac 51791
+cellBarred 0
+userLabel VNZR262
+cellDefinedPrimaryPlmnId d
+end
+
+
+/////// RRU ////////////////////////////////////////////////////////////////////////
+crn Equipment=1,FieldReplaceableUnit=AIR-53
+administrativeState 1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,Transceiver=1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,RiPort=DATA_1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,RiPort=DATA_2
+end
+////////////SEF//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn NodeSupport=1,SectorEquipmentFunction=5
+administrativeState 1
+rfBranchRef Equipment=1,FieldReplaceableUnit=AIR-53,Transceiver=1
+end
+/////////SC////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,SectorCarrier=VNZR272
+configuredMaxTxPower 26000
+noOfRxAntennas 32
+prsEnabled TRUE
+rfBranchRxRef 
+rfBranchTxRef 
+sectorFunctionRef SectorEquipmentFunction=5
+end
+///CellTDD///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,EUtranCellTDD=VNZR272
+subframeAssignment 1
+additionalPlmnList mcc=724,mnc=11,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2
+cellId 113
+channelBandwidth 10000
+earfcn 1800
+primaryPlmnReserved TRUE
+physicalLayerCellIdGroup 23
+physicalLayerSubCellId 1
+rachRootSequence 406
+sectorCarrierRef ENodeBFunction=1,SectorCarrier=VNZR272
+tac 51791
+cellBarred 0
+userLabel VNZR272
+cellDefinedPrimaryPlmnId d
+end
+
+
+/////// RRU ////////////////////////////////////////////////////////////////////////
+crn Equipment=1,FieldReplaceableUnit=AIR-53
+administrativeState 1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,Transceiver=1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,RiPort=DATA_1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,RiPort=DATA_2
+end
+////////////SEF//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn NodeSupport=1,SectorEquipmentFunction=1
+administrativeState 1
+rfBranchRef Equipment=1,FieldReplaceableUnit=AIR-53,Transceiver=1
+end
+/////////SC////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,SectorCarrier=CNZR252
+configuredMaxTxPower 26000
+noOfRxAntennas 32
+prsEnabled TRUE
+rfBranchRxRef 
+rfBranchTxRef 
+sectorFunctionRef SectorEquipmentFunction=1
+end
+///CellTDD///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,EUtranCellTDD=CNZR252
+subframeAssignment 1
+additionalPlmnList mcc=724,mnc=11,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2
+cellId 141
+channelBandwidth 10000
+earfcn 1250
+primaryPlmnReserved TRUE
+physicalLayerCellIdGroup 18
+physicalLayerSubCellId 0
+rachRootSequence 702
+sectorCarrierRef ENodeBFunction=1,SectorCarrier=CNZR252
+tac 51791
+cellBarred 0
+userLabel CNZR252
+cellDefinedPrimaryPlmnId d
+end
+
+
+/////// RRU ////////////////////////////////////////////////////////////////////////
+crn Equipment=1,FieldReplaceableUnit=AIR-53
+administrativeState 1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,Transceiver=1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,RiPort=DATA_1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,RiPort=DATA_2
+end
+////////////SEF//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn NodeSupport=1,SectorEquipmentFunction=3
+administrativeState 1
+rfBranchRef Equipment=1,FieldReplaceableUnit=AIR-53,Transceiver=1
+end
+/////////SC////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,SectorCarrier=CNZR262
+configuredMaxTxPower 26000
+noOfRxAntennas 32
+prsEnabled TRUE
+rfBranchRxRef 
+rfBranchTxRef 
+sectorFunctionRef SectorEquipmentFunction=3
+end
+///CellTDD///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,EUtranCellTDD=CNZR262
+subframeAssignment 1
+additionalPlmnList mcc=724,mnc=11,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2
+cellId 142
+channelBandwidth 10000
+earfcn 1250
+primaryPlmnReserved TRUE
+physicalLayerCellIdGroup 20
+physicalLayerSubCellId 2
+rachRootSequence 710
+sectorCarrierRef ENodeBFunction=1,SectorCarrier=CNZR262
+tac 51791
+cellBarred 0
+userLabel CNZR262
+cellDefinedPrimaryPlmnId d
+end
+
+
+/////// RRU ////////////////////////////////////////////////////////////////////////
+crn Equipment=1,FieldReplaceableUnit=AIR-53
+administrativeState 1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,Transceiver=1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,RiPort=DATA_1
+end
+crn Equipment=1,FieldReplaceableUnit=AIR-53,RiPort=DATA_2
+end
+////////////SEF//////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn NodeSupport=1,SectorEquipmentFunction=5
+administrativeState 1
+rfBranchRef Equipment=1,FieldReplaceableUnit=AIR-53,Transceiver=1
+end
+/////////SC////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,SectorCarrier=CNZR272
+configuredMaxTxPower 26000
+noOfRxAntennas 32
+prsEnabled TRUE
+rfBranchRxRef 
+rfBranchTxRef 
+sectorFunctionRef SectorEquipmentFunction=5
+end
+///CellTDD///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+crn ENodeBFunction=1,EUtranCellTDD=CNZR272
+subframeAssignment 1
+additionalPlmnList mcc=724,mnc=11,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2;mcc=1,mnc=1,mncLength=2
+cellId 143
+channelBandwidth 10000
+earfcn 1250
+primaryPlmnReserved TRUE
+physicalLayerCellIdGroup 23
+physicalLayerSubCellId 1
+rachRootSequence 406
+sectorCarrierRef ENodeBFunction=1,SectorCarrier=CNZR272
+tac 51791
+cellBarred 0
+userLabel CNZR272
+cellDefinedPrimaryPlmnId d
+end

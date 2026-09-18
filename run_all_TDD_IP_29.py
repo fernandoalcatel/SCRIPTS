@@ -2,7 +2,6 @@ import subprocess
 import sys
 import os
 import shutil
-import re
 
 # ==============================
 # 📜 SCRIPTS
@@ -25,38 +24,6 @@ scripts = [
 BASE_DIR = r"C:\SCRIPTS"
 
 
-def remover_linhas_antenas_tx(arquivo):
-    with open(arquivo, "r", encoding="utf-8") as f:
-        conteudo = f.read()
-
-    novo_conteudo = re.sub(
-        r"(?m)^\s*(noOfTxAntennas|noORTxAntennas)\b.*\r?\n?",
-        "",
-        conteudo
-    )
-
-    if novo_conteudo != conteudo:
-        with open(arquivo, "w", encoding="utf-8") as f:
-            f.write(novo_conteudo)
-
-
-def limpar_antenas_tx_geradas():
-    for erb in os.listdir(BASE_DIR):
-        erb_path = os.path.join(BASE_DIR, erb)
-
-        if not os.path.isdir(erb_path) or "_" not in erb:
-            continue
-
-        for file in os.listdir(erb_path):
-            file_path = os.path.join(erb_path, file)
-
-            if (
-                os.path.isfile(file_path)
-                and file.lower().startswith("08_cell_air_radio")
-                and file.lower().endswith((".mos", ".xml"))
-            ):
-                remover_linhas_antenas_tx(file_path)
-
 # ==============================
 # ▶ EXECUTA SCRIPTS
 # ==============================
@@ -71,7 +38,6 @@ for script in scripts:
         print(f"❌ Erro ao executar {script}")
         sys.exit(1)
 
-limpar_antenas_tx_geradas()
 
 # ==============================
 # 📦 ORGANIZA (MOVE PARA 4G)

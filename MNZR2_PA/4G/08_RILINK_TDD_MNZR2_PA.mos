@@ -1,0 +1,12 @@
+confb+
+gs+
+
+/////// Rilink 53 ///////
+cr Equipment=1,RiLink=53
+FieldReplaceableUnit=1,RiPort=T #riPortRef1
+FieldReplaceableUnit=AIR-53,RiPort=DATA_1 #riPortRef2
+lset Equipment=1,RiLink=53$ fronthaulDeviceLineRate 0
+lset Equipment=1,RiLink=53$ transportType 0
+
+gs-
+confb-

@@ -1,3 +1,6 @@
+from validacao_erbs import filtrar_erbs_validas
+from valores_inteiros import inteiro_texto
+from rfport_1800 import herdar_rfport_c1800
 import pandas as pd
 import os
 import re
@@ -17,6 +20,7 @@ with open("4G_CELL_RFPORT_C_D.txt", "r", encoding="utf-8") as f:
 
 # ===== ler abas =====
 df_4g = pd.read_excel(excel_path, sheet_name="4G")
+df_4g = filtrar_erbs_validas(df_4g)
 df_rf = pd.read_excel(excel_path, sheet_name="RF PORT")
 
 # ===== limpar colunas =====
@@ -30,6 +34,7 @@ def limpar(df):
     return df
 
 df_4g = limpar(df_4g)
+df_4g = herdar_rfport_c1800(df_4g)
 df_rf = limpar(df_rf)
 
 # Linhas sem AntennaUnit na aba RF PORT sao registros auxiliares/multicast.
@@ -84,7 +89,7 @@ for sigla_erb_uf, df_erb in df.groupby('[P]SIGLA_ERB_UF'):
         try:
             # ===== valores =====
             rru = f"RRU-{inteiro(row, '[RRU_POSITION]')}"
-            sector = str(row['[SECTOR_EQUIP]'])
+            sector = inteiro_texto(row['[SECTOR_EQUIP]'], 'SECTOR_EQUIP')
             sigla_logica = str(row.get('[P]SIGLA_LOGICA', 'SEM_NOME')).strip()
 
             antenna_unit = str(inteiro(row, '[AntennaUnit]'))

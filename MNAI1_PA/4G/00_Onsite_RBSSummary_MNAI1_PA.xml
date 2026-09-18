@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?><summary:AutoIntegrationRbsSummaryFile xmlns:summary="http://www.ericsson.se/RbsSummaryFileSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.ericsson.se/RbsSummaryFileSchemaSummaryFile.xsd">
+<Format revision="F" />
+<ConfigurationFiles upgradePackageFilePath="/RadioNode_CXP2010174_2_R32J12_25.Q2" siteEquipmentFilePath="02_SiteEquipment_MNAI1_PA.xml" siteBasicFilePath="01_SiteBasic_MNAI1_PA.xml" />
+</summary:AutoIntegrationRbsSummaryFile>

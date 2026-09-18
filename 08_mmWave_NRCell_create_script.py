@@ -1,3 +1,5 @@
+from validacao_erbs import filtrar_erbs_validas
+from valores_inteiros import inteiro_texto
 import os
 import re
 
@@ -14,6 +16,7 @@ base_path = "."
 
 
 df = pd.read_excel(arquivo_excel, sheet_name=aba)
+df = filtrar_erbs_validas(df)
 
 with open(template_path, "r", encoding="utf-8") as f:
     template = f.read()
@@ -65,7 +68,6 @@ def aplicar_parametros_rach_alto(texto):
     parametros = (
         "rachPreambleFormat 0\n"
         "tddUlDlPattern 1\n"
-        "tddUlDlPattern 1\n"
         "tddSpecialSlotPattern 3"
     )
     return re.sub(r"(?m)^rachPreambleFormat\s+0$", parametros, texto, count=1)
@@ -86,6 +88,8 @@ def aplicar_replace(bloco, row, site_mg=False):
 
     rru = limpar_valor(row.get("RRU", ""))
     if rru:
+        rru = inteiro_texto(rru, "RRU")
+    if rru:
         texto = re.sub(
             r"FieldReplaceableUnit=AIR-[A-Za-z0-9_-]+",
             f"FieldReplaceableUnit=AIR-{rru}",
@@ -94,7 +98,7 @@ def aplicar_replace(bloco, row, site_mg=False):
     else:
         print(f"AVISO: RRU vazio - SIGLA_LOGICA: {sigla_logica}")
 
-    sector_equip = limpar_valor(row.get("[SECTOR_EQUIP]", ""))
+    sector_equip = inteiro_texto(row.get("[SECTOR_EQUIP]", ""), "SECTOR_EQUIP")
     texto = re.sub(r"SectorEquipmentFunction=\d+", f"SectorEquipmentFunction={sector_equip}", texto)
     texto = texto.replace(old_cell, sigla_logica)
 

@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<hello xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+<capabilities>
+<capability>urn:ietf:params:netconf:base:1.0</capability>
+</capabilities>
+</hello>
+]]>]]>
+<rpc message-id="1" xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+<edit-config>
+<target>
+<running />
+</target>
+<config xmlns:xc="urn:ietf:params:xml:ns:netconf:base:1.0">
+<ManagedElement xmlns="urn:com:ericsson:ecim:ComTop">
+<managedElementId>MTJO1_PA</managedElementId>
+<Transport>
+<transportId>1</transportId>
+<VlanPort xmlns="urn:com:ericsson:ecim:RtnL2VlanPort">
+<encapsulation>ManagedElement=MTJO1_PA,Transport=1,EthernetPort=TN_IDL_B</encapsulation>
+<isTagged>true</isTagged>
+<lowLatencySwitching>false</lowLatencySwitching>
+<vlanId>3650</vlanId>
+<vlanPortId>NR_S1</vlanPortId>
+</VlanPort>
+<VlanPort xmlns="urn:com:ericsson:ecim:RtnL2VlanPort">
+<encapsulation>ManagedElement=MTJO1_PA,Transport=1,EthernetPort=TN_IDL_B</encapsulation>
+<isTagged>true</isTagged>
+<lowLatencySwitching>false</lowLatencySwitching>
+<vlanId>3645</vlanId>
+<vlanPortId>NR_X2</vlanPortId>
+</VlanPort>
+<Router xmlns="urn:com:ericsson:ecim:RtnL3Router">
+<routerId>NR_S1</routerId>
+<InterfaceIPv4 xmlns="urn:com:ericsson:ecim:RtnL3InterfaceIPv4">
+<arpTimeout>300</arpTimeout>
+<bfdStaticRoutes>DISABLED</bfdStaticRoutes>
+<encapsulation>ManagedElement=MTJO1_PA,Transport=1,VlanPort=NR_S1</encapsulation>
+<interfaceIPv4Id>1</interfaceIPv4Id>
+<mtu>1500</mtu>
+<pcpArp>6</pcpArp>
+<trustDSCP>true</trustDSCP>
+<AddressIPv4>
+<address>10.1.114.189/31</address>
+<addressIPv4Id>1</addressIPv4Id>
+<configurationMode>MANUAL</configurationMode>
+<dhcpClientIdentifierType>AUTOMATIC</dhcpClientIdentifierType>
+</AddressIPv4>
+</InterfaceIPv4>
+<RouteTableIPv4Static xmlns="urn:com:ericsson:ecim:RtnRoutesStaticRouteIPv4">
+<routeTableIPv4StaticId>1</routeTableIPv4StaticId>
+<Dst>
+<dst>0.0.0.0/0</dst>
+<dstId>1</dstId>
+<NextHop>
+<address>10.1.114.188</address>
+<adminDistance>16</adminDistance>
+<bfdMonitoring>true</bfdMonitoring>
+<nextHopId>1</nextHopId>
+</NextHop>
+</Dst>
+</RouteTableIPv4Static>
+<TwampResponder xmlns="urn:com:ericsson:ecim:RtnTwampResponder">
+<ipAddress>ManagedElement=MTJO1_PA,Transport=1,Router=NR_S1,InterfaceIPv4=1,AddressIPv4=1</ipAddress>
+<twampResponderId>1</twampResponderId>
+<udpPort>4000</udpPort>
+</TwampResponder>
+</Router>
+<Router xmlns="urn:com:ericsson:ecim:RtnL3Router">
+<routerId>NR_X2</routerId>
+<InterfaceIPv4 xmlns="urn:com:ericsson:ecim:RtnL3InterfaceIPv4">
+<arpTimeout>300</arpTimeout>
+<bfdStaticRoutes>DISABLED</bfdStaticRoutes>
+<encapsulation>ManagedElement=MTJO1_PA,Transport=1,VlanPort=NR_X2</encapsulation>
+<interfaceIPv4Id>1</interfaceIPv4Id>
+<mtu>1500</mtu>
+<pcpArp>6</pcpArp>
+<trustDSCP>true</trustDSCP>
+<AddressIPv4>
+<address>10.1.52.193/31</address>
+<addressIPv4Id>1</addressIPv4Id>
+<configurationMode>MANUAL</configurationMode>
+<dhcpClientIdentifierType>AUTOMATIC</dhcpClientIdentifierType>
+</AddressIPv4>
+</InterfaceIPv4>
+<RouteTableIPv4Static xmlns="urn:com:ericsson:ecim:RtnRoutesStaticRouteIPv4">
+<routeTableIPv4StaticId>1</routeTableIPv4StaticId>
+<Dst>
+<dst>0.0.0.0/0</dst>
+<dstId>1</dstId>
+<NextHop>
+<address>10.1.52.192</address>
+<adminDistance>16</adminDistance>
+<bfdMonitoring>true</bfdMonitoring>
+<nextHopId>1</nextHopId>
+</NextHop>
+</Dst>
+</RouteTableIPv4Static>
+</Router>
+<Router xmlns="urn:com:ericsson:ecim:RtnL3Router">
+<routerId>Node_Internal_F1</routerId>
+<InterfaceIPv4 xmlns="urn:com:ericsson:ecim:RtnL3InterfaceIPv4">
+<arpTimeout>300</arpTimeout>
+<bfdStaticRoutes>DISABLED</bfdStaticRoutes>
+<interfaceIPv4Id>NRCUCP</interfaceIPv4Id>
+<loopback/>
+<mtu>1500</mtu>
+<pcpArp>6</pcpArp>
+<trustDSCP>true</trustDSCP>
+<userLabel>F1CUCP</userLabel>
+<AddressIPv4>
+<address>169.254.42.42/32</address>
+<addressIPv4Id>1</addressIPv4Id>
+<configurationMode>MANUAL</configurationMode>
+<dhcpClientIdentifierType>AUTOMATIC</dhcpClientIdentifierType>
+<userLabel>F1CUCP</userLabel>
+</AddressIPv4>
+</InterfaceIPv4>
+<InterfaceIPv4 xmlns="urn:com:ericsson:ecim:RtnL3InterfaceIPv4">
+<arpTimeout>300</arpTimeout>
+<bfdStaticRoutes>DISABLED</bfdStaticRoutes>
+<interfaceIPv4Id>NRDU</interfaceIPv4Id>
+<loopback/>
+<mtu>1500</mtu>
+<pcpArp>6</pcpArp>
+<trustDSCP>true</trustDSCP>
+<userLabel>F1CUCP</userLabel>
+<AddressIPv4>
+<address>169.254.42.43/32</address>
+<addressIPv4Id>1</addressIPv4Id>
+<configurationMode>MANUAL</configurationMode>
+<dhcpClientIdentifierType>AUTOMATIC</dhcpClientIdentifierType>
+<userLabel>F1DU</userLabel>
+</AddressIPv4>
+</InterfaceIPv4>
+</Router>
+</Transport>
+</ManagedElement>
+</config>
+</edit-config>
+</rpc>
+]]>]]>
+<rpc message-id="Closing" xmlns="urn:ietf:params:xml:ns:netconf:base:1.0">
+<close-session></close-session>
+</rpc>
+]]>]]>

@@ -1,5 +1,14 @@
+from validacao_erbs import filtrar_erbs_validas
 import pandas as pd
 import os
+import re
+
+
+def inteiro_xml(valor, campo):
+    texto = str(valor).strip()
+    if not re.fullmatch(r"[0-9]+(?:\.0+)?", texto):
+        raise ValueError(f"{campo} deve ser inteiro, recebido: {valor!r}")
+    return str(int(texto.split(".")[0]))
 
 # === ARQUIVOS ===
 excel_rfp = "RFP_MASTER.xlsx"
@@ -11,6 +20,7 @@ with open(xml_template, "r", encoding="utf-8") as f:
 
 # === LER PLANILHA ===
 df = pd.read_excel(excel_rfp, sheet_name="4G")
+df = filtrar_erbs_validas(df)
 
 # === FUNÇÃO PARA ENCONTRAR COLUNA ===
 def find_col(df, keyword):
@@ -49,17 +59,17 @@ for _, row in df.iterrows():
 
     # eNBId
     if col_enb:
-        enb = str(row[col_enb]).strip()
+        enb = inteiro_xml(row[col_enb], "eNBId")
         xml = xml.replace("<eNBId>321133</eNBId>", f"<eNBId>{enb}</eNBId>")
 
     # MCC
     if col_mcc:
-        mcc = str(row[col_mcc]).strip()
+        mcc = inteiro_xml(row[col_mcc], "MCC")
         xml = xml.replace("<mcc>724</mcc>", f"<mcc>{mcc}</mcc>")
 
     # MNC
     if col_mnc:
-        mnc = str(row[col_mnc]).strip()
+        mnc = inteiro_xml(row[col_mnc], "MNC")
         xml = xml.replace("<mnc>11</mnc>", f"<mnc>{mnc}</mnc>")
 
     # === SALVAR ===

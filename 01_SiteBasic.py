@@ -1,3 +1,4 @@
+from validacao_erbs import filtrar_erbs_validas
 import pandas as pd
 import os
 import re
@@ -88,7 +89,7 @@ def replace_ntp_server_ips(xml, ntp1_ip, ntp2_ip):
 def get_tn_idl(modelo):
     modelo = str(modelo)
 
-    if "6655" in modelo:
+    if "6655" in modelo or "6672" in modelo:
         return "TN_IDL_C"
     elif "6647" in modelo or "6651" in modelo:
         return "TN_IDL_B"
@@ -98,6 +99,7 @@ def get_tn_idl(modelo):
 
 # === LER RFP ===
 df = pd.read_excel(excel_rfp, sheet_name="4G")
+df = filtrar_erbs_validas(df)
 
 col_sigla = find_col(df, "SIGLA_ERB_UF")
 col_modelo = find_col(df, "MODELO_CONTROLADORA")

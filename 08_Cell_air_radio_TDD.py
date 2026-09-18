@@ -1,3 +1,5 @@
+from validacao_erbs import filtrar_erbs_validas
+from valores_inteiros import inteiro_texto
 import os
 import pandas as pd
 
@@ -13,6 +15,7 @@ sheet_name = "4G"
 # =========================
 
 df = pd.read_excel(excel_file, sheet_name=sheet_name)
+df = filtrar_erbs_validas(df)
 
 # =========================
 # LOAD TEMPLATE (INTACTO)
@@ -59,12 +62,12 @@ for sigla, group in grouped:
 
         mos = mos.replace(
             "FieldReplaceableUnit=AIR-1",
-            f"FieldReplaceableUnit=AIR-{row['[RRU_POSITION]']}"
+            f"FieldReplaceableUnit=AIR-{inteiro_texto(row['[RRU_POSITION]'], '[RRU_POSITION]')}"
         )
 
         mos = mos.replace(
             "SectorEquipmentFunction=1",
-            f"SectorEquipmentFunction={row['[SECTOR_EQUIP]']}"
+            f"SectorEquipmentFunction={inteiro_texto(row['[SECTOR_EQUIP]'], '[SECTOR_EQUIP]')}"
         )
 
         mos = mos.replace(
@@ -84,27 +87,27 @@ for sigla, group in grouped:
 
         mos = mos.replace(
             "cellId 81",
-            f"cellId {row['[P]CELL_ID']}"
+            f"cellId {inteiro_texto(row['[P]CELL_ID'], '[P]CELL_ID')}"
         )
 
         mos = mos.replace(
             "earfcn 39450",
-            f"earfcn {row['[P]DL_EARFCN']}"
+            f"earfcn {inteiro_texto(row['[P]DL_EARFCN'], '[P]DL_EARFCN')}"
         )
 
         mos = mos.replace(
             "physicalLayerCellIdGroup 144",
-            f"physicalLayerCellIdGroup {row['[physicalLayerCellIdGroup]']}"
+            f"physicalLayerCellIdGroup {inteiro_texto(row['[physicalLayerCellIdGroup]'], '[physicalLayerCellIdGroup]')}"
         )
 
         mos = mos.replace(
             "physicalLayerSubCellId 0",
-            f"physicalLayerSubCellId {row['[physicalLayerSubCellId]']}"
+            f"physicalLayerSubCellId {inteiro_texto(row['[physicalLayerSubCellId]'], '[physicalLayerSubCellId]')}"
         )
 
         mos = mos.replace(
             "rachRootSequence 432",
-            f"rachRootSequence {row['[P]ROOT_SEQUENCE']}"
+            f"rachRootSequence {inteiro_texto(row['[P]ROOT_SEQUENCE'], '[P]ROOT_SEQUENCE')}"
         )
 
         mos = mos.replace(
@@ -128,7 +131,7 @@ for sigla, group in grouped:
 
         mos = mos.replace(
             "mnc=11",
-            f"mnc={row['[P]MNC']}"
+            f"mnc={inteiro_texto(row['[P]MNC'], '[P]MNC')}"
         )
 
         # =========================
